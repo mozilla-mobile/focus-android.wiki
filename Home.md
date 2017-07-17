@@ -1,1 +1,0 @@
-# Firefox Focus for Android
