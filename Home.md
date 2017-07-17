@@ -1,1 +1,16 @@
-# 
+# Firefox Focus for Android
+
+> Browse like no one’s watching. The new Firefox Focus automatically blocks a wide range of ads and online trackers — from the moment you launch it to the second you leave it. Easily erase your history, passwords and cookies, so you won’t get followed by things like unwanted ads.
+
+https://www.mozilla.org/firefox/focus/
+
+## User support
+
+* Support articles: https://support.mozilla.org/en-US/products/focus-firefox/firefox-focus-android
+* Support forum: https://support.mozilla.org/en-US/questions/focus-firefox
+
+## Download
+
+* Google Play - Firefox Focus: https://play.google.com/store/apps/details?id=org.mozilla.focus
+* Google Play - Firefox Klar: https://play.google.com/store/apps/details?id=org.mozilla.klar
+* APKs: https://github.com/mozilla-mobile/focus-android/releases
