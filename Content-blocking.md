@@ -1,5 +1,3 @@
-# Content blocking
-
 ## Tracking protection: lists and general overview
 
 We use the disconnect tracking protection lists, these consist of:
