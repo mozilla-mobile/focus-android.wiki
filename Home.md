@@ -20,3 +20,7 @@ https://www.mozilla.org/firefox/focus/
 * [Content blocking](https://github.com/mozilla-mobile/focus-android/wiki/Content-blocking)
 * [Localization](https://github.com/mozilla-mobile/focus-android/wiki/Localization)
 * [Telemetry](https://github.com/mozilla-mobile/focus-android/wiki/Telemetry)
+
+## Product Management
+* [Roadmap](https://github.com/mozilla-mobile/focus-android/projects/2)
+* [Release schedule 2017](https://wiki.mozilla.org/Mobile/Focus/Android/Train_Schedule)
