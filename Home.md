@@ -7,7 +7,7 @@ https://www.mozilla.org/firefox/focus/
 ## User support
 
 * Support articles: https://support.mozilla.org/en-US/products/focus-firefox/firefox-focus-android
-* Support forum: https://support.mozilla.org/en-US/questions/focus-firefox
+* Support forum: https://support.mozilla.org/en-US/questions/focus-firefox?show=all
 
 ## Download
 
