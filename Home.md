@@ -15,7 +15,7 @@ https://www.mozilla.org/firefox/focus/
 * Google Play - Firefox Klar: https://play.google.com/store/apps/details?id=org.mozilla.klar
 * APKs: https://github.com/mozilla-mobile/focus-android/releases
 
-## Documentation
+## Developer Documentation
 
 * [Content blocking](https://github.com/mozilla-mobile/focus-android/wiki/Content-blocking)
 * [Localization](https://github.com/mozilla-mobile/focus-android/wiki/Localization)
