@@ -27,40 +27,71 @@ As part of the event ping the most recent state of the user's setting is sent (d
 
 The event ping contains a list of events ([see event format on readthedocs.io](http://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/collection/events.html)) for the following actions:
 
-* Start session - ("action", "foreground", "app")
-* Stop session - ("action", "background", "app")
-* (Browsing) URL entered: - ("action", "type_url", "search_bar")
-* (Browsing) Incoming normal browsing intent from third-party app - ("action", "intent_url", "app")
-* (Browsing) Incoming custom tab intent from third-party app - ("action", "intent_custom_tab", "app", options). Options is a list of enabled custom tab options as requested by the third-party app, e.g. [hasToolbarColor, hasCloseButton] etc.
-* (Browsing) Text selection action from third-party app ("action", "text_selection_intent", "app")
-* (Browsing) Long press on image or link, or image in link ("action", "long_press", "browser")
-* (CustomTab) Custom Tab close button clicked - ("action", "click", "custom_tab_close_but")
-* (CustomTab) Custom Tab action button clicked - ("action", "click", "custom_tab_action_bu")
-* (CustomTab) Browser Menu custom tab item selected - ("action", "open", "menu", "custom_tab")
-* (BrowserContextMenu) Context menu dismissed without any selection ("action", "cancel", "browser_contextmenu")
-* (BrowserContextMenu) Share Link menu item selected ("action", "share", "browser_contextmenu", "link")
-* (BrowserContextMenu) Copy link menu item selected ("action", "copy", "browser_contextmenu", "link")
-* (BrowserContextMenu) Share Image menu item selected ("action", "share", "browser_contextmenu", "image")
-* (BrowserContextMenu) Copy Image menu item selected ("action", "copy", "browser_contextmenu", "image")
-* (BrowserContextMenu) Save Image menu item selected ("action", "save", "browser_contextmenu", "image")
-* (Search) Query entered: - ("action", "type_query", "search_bar")
-* (Search) Query/Hint clicked: - ("action", "select_query", "search_bar")
-* (Erase) UI button clicked - ("action", "click", "erase_button")
-* (Erase) Device's back button pressed -> User goes back to home screen ("action", "click", "back_button", "erase_home")
-* (Erase) Device's back button pressed -> User goes back to third-party app ("action", "click", "back_button", "erase_app")
-* (Erase) Notification clicked - ("action", "click", "notification", "erase")
-* (Erase) Home screen shortcut clicked - ("action", "click", "shortcut", "erase")
-* Enable/Disable content blocking for session - ("action", "click", "blocking_switch", "true/false")
+##### Sessions
+
+* Start session: `("action", "foreground", "app")`
+* Stop session: `("action", "background", "app")`
+
+##### Browsing
+
+* URL entered: `("action", "type_url", "search_bar")`
+* Incoming normal browsing intent from third-party app `("action", "intent_url", "app")`
+* Text selection action from third-party app: `("action", "text_selection_intent", "app")`
+* Long press on image or link, or image in link: `("action", "long_press", "browser")`
+
+##### Custom Tabs
+
+* Incoming custom tab intent from third-party app: `("action", "intent_custom_tab", "app", options)`. Options is a list of enabled custom tab options as requested by the third-party app, e.g. [hasToolbarColor, hasCloseButton] etc.
+* Custom Tab close button clicked - ("action", "click", "custom_tab_close_but")
+* Custom Tab action button clicked - ("action", "click", "custom_tab_action_bu")
+* Browser Menu custom tab item selected - ("action", "open", "menu", "custom_tab")
+
+##### Context Menu
+
+* Context menu dismissed without any selection ("action", "cancel", "browser_contextmenu")
+* Share Link menu item selected ("action", "share", "browser_contextmenu", "link")
+* Copy link menu item selected ("action", "copy", "browser_contextmenu", "link")
+* Share Image menu item selected ("action", "share", "browser_contextmenu", "image")
+* Copy Image menu item selected ("action", "copy", "browser_contextmenu", "image")
+* Save Image menu item selected ("action", "save", "browser_contextmenu", "image")
+
+##### Search
+
+* Query entered: - ("action", "type_query", "search_bar")
+* Query/Hint clicked: - ("action", "select_query", "search_bar")
+
+##### Erasing session
+
+* Floating action button clicked - ("action", "click", "erase_button")
+* Device's back button pressed -> User goes back to home screen ("action", "click", "back_button", "erase_home")
+* Device's back button pressed -> User goes back to third-party app ("action", "click", "back_button", "erase_app")
+* Notification clicked - ("action", "click", "notification", "erase")
 * Notification: "Erase" action clicked: ("action", "click", "notification_action", "erase")
-* Notification: "Open" action clicked: ("action", "click", "notification_action", "open")
-* Setting changed: - ("action", "change", "settings", <key>, { "to": <value> })
+* Home screen shortcut clicked - ("action", "click", "shortcut", "erase")
+
+##### Menu
+
+* Enable/Disable content blocking for session - ("action", "click", "blocking_switch", "true/false")
 * Share URL with third-party app - ("action", "share", "menu")
 * Open default app for URL - ("action", "open", "menu", "default")
 * Open Firefox directly - ("action", "open", "menu", "firefox")
 * Open an app for this URL from a list of available apps - ("action", "open", "menu", "selection")
-* (Firstrun) Showing a first run page: ("action", "show", "firstrun", "<page>") (Page numbers start at 0. Initially when the firstrun tour is shown an event for the first page (0) is fired.
-* (Firstrun) Skip button is pressed: ("action", "click", "firstrun", "skip")
-* (Firstrun) Finish button on the last page of the tour is pressed: ("action", "click", "firstrun", "finish")
+
+##### Notification
+
+* Notification clicked - ("action", "click", "notification", "erase")
+* Notification: "Erase" action clicked: ("action", "click", "notification_action", "erase")
+* Notification: "Open" action clicked: ("action", "click", "notification_action", "open")
+
+##### Settings
+
+* Setting changed: - ("action", "change", "settings", <key>, { "to": <value> })
+
+##### Firstrun
+
+* Showing a first run page: ("action", "show", "firstrun", "<page>") (Page numbers start at 0. Initially when the firstrun tour is shown an event for the first page (0) is fired.
+* Skip button is pressed: ("action", "click", "firstrun", "skip")
+* Finish button on the last page of the tour is pressed: ("action", "click", "firstrun", "finish")
 
 #### Limits
 
