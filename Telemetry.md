@@ -29,69 +29,86 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ##### Sessions
 
-* Start session: `("action", "foreground", "app")`
-* Stop session: `("action", "background", "app")`
+| Event                                    | category | method     | object | value  |
+|------------------------------------------|----------|------------|--------|--------|
+| Start session (App is in the foreground) | action   | foreground | app    |        |
+| Stop session (App is in the background)  | action   | background | app    |        |
 
 ##### Browsing
 
-* URL entered: `("action", "type_url", "search_bar")`
-* Incoming normal browsing intent from third-party app `("action", "intent_url", "app")`
-* Text selection action from third-party app: `("action", "text_selection_intent", "app")`
-* Long press on image or link, or image in link: `("action", "long_press", "browser")`
+| Event                                      | category | method                | object     | value  |
+|--------------------------------------------|----------|-----------------------|------------|--------|
+| URL entered                                | action   | type_url              | search_bar |        |
+| Search entered                             | action   | type_search           | search_bar |        |
+| Search hint clicked ("Search for ...")     | action   | select_query          | search_bar |        |
+| Link from third-party app                  | action   | intent_url            | app        |        |
+| Text selection action from third-party app | action   | text_selection_intent | app        |        |
+| Long press on image / link (Context menu)  | action   | long_press            | browser    |        |
 
 ##### Custom Tabs
 
-* Incoming custom tab intent from third-party app: `("action", "intent_custom_tab", "app", options)`. Options is a list of enabled custom tab options as requested by the third-party app, e.g. [hasToolbarColor, hasCloseButton] etc.
-* Custom Tab close button clicked - ("action", "click", "custom_tab_close_but")
-* Custom Tab action button clicked - ("action", "click", "custom_tab_action_bu")
-* Browser Menu custom tab item selected - ("action", "open", "menu", "custom_tab")
+| Event                     | category | method            | object               | value      | extras     |
+|---------------------------|----------|-------------------|----------------------|------------|------------|
+| Custom tab opened         | action   | intent_custom_tab | app                  |            | `options`* |
+| "Close" button clicked    | action   | click             | custom_tab_close_bu  |            |            |
+| "Action" button clicked   | action   | click             | custom_tab_action_bu |            |            |
+| Custom menu item selected | action   | open              | menu                 | custom_tab |            |
+
+(*) `options` is a JSON map of enabled custom tab options as requested by the third-party app, e.g. [hasToolbarColor, hasCloseButton]
 
 ##### Context Menu
 
-* Context menu dismissed without any selection ("action", "cancel", "browser_contextmenu")
-* Share Link menu item selected ("action", "share", "browser_contextmenu", "link")
-* Copy link menu item selected ("action", "copy", "browser_contextmenu", "link")
-* Share Image menu item selected ("action", "share", "browser_contextmenu", "image")
-* Copy Image menu item selected ("action", "copy", "browser_contextmenu", "image")
-* Save Image menu item selected ("action", "save", "browser_contextmenu", "image")
-
-##### Search
-
-* Query entered: - ("action", "type_query", "search_bar")
-* Query/Hint clicked: - ("action", "select_query", "search_bar")
+| Event                                    | category | method      | object               | value        |
+|------------------------------------------|----------|-------------|----------------------|--------------|
+| Context menu dismissed without selection | action   | cancel      | browser_contextmenu  |              |
+| Share Link menu item selected            | action   | share       | browser_contextmenu  | link         |
+| Copy link menu item selected             | action   | copy        | browser_contextmenu  | link         |
+| Share Image menu item selected           | action   | share       | browser_contextmenu  | image        |
+| Copy Image menu item selected            | action   | copy        | browser_contextmenu  | image        |
+| Save Image menu item selected            | action   | save        | browser_contextmenu  | image        |
 
 ##### Erasing session
 
-* Floating action button clicked - ("action", "click", "erase_button")
-* Device's back button pressed -> User goes back to home screen ("action", "click", "back_button", "erase_home")
-* Device's back button pressed -> User goes back to third-party app ("action", "click", "back_button", "erase_app")
-* Notification clicked - ("action", "click", "notification", "erase")
-* Notification: "Erase" action clicked: ("action", "click", "notification_action", "erase")
-* Home screen shortcut clicked - ("action", "click", "shortcut", "erase")
+| Event                                    | category | method      | object        | value        |
+|------------------------------------------|----------|-------------|---------------|--------------|
+| Floating action button clicked           | action   | click       | erase_button  |              |
+| Back button clicked: Home screen         | action   | click       | back_button   | erase_home   |
+| Back button clicked: Previous app        | action   | click       | back_button   | erase_app    |
+| Notification clicked                     | action   | click       | notification  | erase        |
+| Home screen shortcut clicked             | action   | click       | shortcut      | erase        |
 
 ##### Menu
 
-* Enable/Disable content blocking for session - ("action", "click", "blocking_switch", "true/false")
-* Share URL with third-party app - ("action", "share", "menu")
-* Open default app for URL - ("action", "open", "menu", "default")
-* Open Firefox directly - ("action", "open", "menu", "firefox")
-* Open an app for this URL from a list of available apps - ("action", "open", "menu", "selection")
+| Event                                       | category | method   | object          | value        |
+|---------------------------------------------|----------|----------|-----------------|--------------|
+| Enable/Disable content blocking for session | action   | click    | blocking_switch | true/false   |
+| Share URL with third-party app              | action   | share    | menu            |              |
+| Open default app for URL                    | action   | open     | menu            | default      |
+| Open Firefox                                | action   | open     | menu            | firefox      |
+| Open with ... (Show app chooser)            | action   | open     | menu            | selection    |
 
 ##### Notification
 
-* Notification clicked - ("action", "click", "notification", "erase")
-* Notification: "Erase" action clicked: ("action", "click", "notification_action", "erase")
-* Notification: "Open" action clicked: ("action", "click", "notification_action", "open")
+| Event                                       | category | method   | object              | value        |
+|---------------------------------------------|----------|----------|---------------------|--------------|
+| Notification clicked (Erase)                | action   | click    | notification        | erase        |
+| Notification: "Open" action clicked         | action   | click    | notification_action | open         |
 
 ##### Settings
 
-* Setting changed: - ("action", "change", "settings", <key>, { "to": <value> })
+| Event                     | category | method   | object     | value        | extras              |
+|---------------------------|----------|----------|------------|--------------|---------------------|
+| Setting changed           | action   | change   | settings   | <key>        | `{ "to": <value> }` |             
 
 ##### Firstrun
 
-* Showing a first run page: ("action", "show", "firstrun", "<page>") (Page numbers start at 0. Initially when the firstrun tour is shown an event for the first page (0) is fired.
-* Skip button is pressed: ("action", "click", "firstrun", "skip")
-* Finish button on the last page of the tour is pressed: ("action", "click", "firstrun", "finish")
+| Event                                       | category | method   | object              | value        |
+|---------------------------------------------|----------|----------|---------------------|--------------|
+| Showing a first run page                    | action   | show     | firstrun            | `page`*      |
+| Skip button pressed                         | action   | click    | firstrun            | skip         |
+| Finish button pressed                       | action   | click    | firstrun            | finish       |
+
+(*) Page numbers start at 0. Initially when the firstrun tour is shown an event for the first page (0) is fired.
 
 #### Limits
 
