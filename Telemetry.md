@@ -12,16 +12,20 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 
 As part of the event ping the most recent state of the user's setting is sent (default values in **bold**):
 
-* Search engine selection (`pref_search_engine`: search engine identifier; *If this setting has not been changed by the user then this value is **null** [The actual search engine depends on the user's locale in this case]*)
-* Block ad trackers (`pref_privacy_block_ads`: **true**/false)
-* Block analytics trackers (`pref_privacy_block_other`: true/**false**)
-* Block social trackers (`pref_privacy_block_social`: **true**/false)
-* Block content trackers (`pref_privacy_block_analytics`: **true**/false)
-* Block web fonts (`pref_performance_block_webfonts`: true/**false**)
-* Block images (`pref_performance_block_images`: true/**false**)
-* Locale override (`pref_locale`: **empty string**/<locale-code>). **empty string** indicates "System Default" locale is selected.
-* Focus is set as the default browser (`pref_default_browser`: true/**false**)
-* Stealth mode (`pref_secure`): **true**/false
+| Setting                  | Key                             | Value
+|--------------------------|---------------------------------|----------------------
+| Search engine selection  | pref_search_engine              | Search engine name
+| Block ad trackers        | pref_privacy_block_ads          | **true**/false
+| Block analytics trackers | pref_privacy_block_analytics    | **true**/false
+| Block social trackers    | pref_privacy_block_social       | **true**/false
+| Block content trackers   | pref_privacy_block_other        | true/**false**
+| Block web fonts          | pref_performance_block_webfonts | true/**false**
+| Block images             | pref_performance_block_images   | true/**false**
+| Locale override          | pref_locale                     | **empty string**/`locale-code`(*)
+| Default browser          | pref_default_browser            | true/**false**
+| Stealth mode             | pref_secure                     | **true**/false
+
+(*) An **empty string** value indicates "System Default" locale is selected.
 
 #### Events
 
