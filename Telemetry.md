@@ -98,6 +98,13 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Notification clicked (Erase)                | action   | click    | notification        | erase        |
 | Notification: "Open" action clicked         | action   | click    | notification_action | open         |
 
+##### Downloads
+
+| Event                                       | category | method   | object              | value        |
+|---------------------------------------------|----------|----------|---------------------|--------------|
+| Clicked "Download"                          | action   | click    | download_dialog     | download     |
+| Clicked "Cancel"                            | action   | click    | download_dialog     |cancel_download|
+
 ##### Settings
 
 | Event                     | category | method   | object     | value        | extras              |
