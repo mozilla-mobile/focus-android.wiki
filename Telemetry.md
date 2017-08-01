@@ -106,6 +106,14 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Clicked "Download"                          | action   | click    | download_dialog     | download        |
 | Clicked "Cancel"                            | action   | click    | download_dialog     | cancel |
 
+##### Add to Home screen
+
+| Event                                       | category | method   | object              | value           |
+|---------------------------------------------|----------|----------|---------------------|-----------------|
+| Clicked "Add to Home screen" in dialog      | action | click  | add_to_homescreen_dialog | add_to_homescreen  |
+| Clicked "Cancel" in dialog                  | action   | click    | add_to_homescreen_dialog| cancel |
+| Open Focus from Home screen shortcut        | action   | click    | homescreen_shortcut | open |
+
 ##### Settings
 
 | Event                     | category | method   | object     | value        | extras              |
