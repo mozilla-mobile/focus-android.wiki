@@ -17,6 +17,7 @@ https://www.mozilla.org/firefox/focus/
 
 ## Developer Documentation
 
+* [Architecture decisions](https://github.com/mozilla-mobile/focus-android/wiki/Architecture-Decisions)
 * [Content blocking](https://github.com/mozilla-mobile/focus-android/wiki/Content-blocking)
 * [Localization](https://github.com/mozilla-mobile/focus-android/wiki/Localization)
 * [Telemetry](https://github.com/mozilla-mobile/focus-android/wiki/Telemetry)
