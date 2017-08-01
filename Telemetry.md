@@ -101,10 +101,10 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ##### Downloads
 
-| Event                                       | category | method   | object              | value        |
-|---------------------------------------------|----------|----------|---------------------|--------------|
-| Clicked "Download"                          | action   | click    | download_dialog     | download     |
-| Clicked "Cancel"                            | action   | click    | download_dialog     |cancel_download|
+| Event                                       | category | method   | object              | value           |
+|---------------------------------------------|----------|----------|---------------------|-----------------|
+| Clicked "Download"                          | action   | click    | download_dialog     | download        |
+| Clicked "Cancel"                            | action   | click    | download_dialog     | cancel_download |
 
 ##### Settings
 
