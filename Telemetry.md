@@ -114,6 +114,13 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Clicked "Cancel" in dialog                  | action   | click    | add_to_homescreen_dialog| cancel |
 | Open Focus from Home screen shortcut        | action   | click    | homescreen_shortcut | open |
 
+##### Share to Focus Event
+
+| Event                                       | category | method   | object              | value           |
+|---------------------------------------------|----------|----------|---------------------|-----------------|
+| Shared URL to Focus                         | action   | share_intent  | app            | url             |
+| Shared Search Terms to Focus                | action   | share_intent  | app            | search          |
+
 ##### Settings
 
 | Event                     | category | method   | object     | value        | extras              |
