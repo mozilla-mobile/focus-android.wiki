@@ -70,6 +70,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Share Image menu item selected           | action   | share       | browser_contextmenu  | image        |
 | Copy Image menu item selected            | action   | copy        | browser_contextmenu  | image        |
 | Save Image menu item selected            | action   | save        | browser_contextmenu  | image        |
+| Open link in new tab                     | action   | open        | browser_contextmenu  | tab          |
 
 ##### Erasing session
 
@@ -136,6 +137,12 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Finish button pressed                       | action   | click    | firstrun            | finish       |
 
 (*) Page numbers start at 0. Initially when the firstrun tour is shown an event for the first page (0) is fired.
+
+##### Multitasking / Tabs
+
+| Event                                       | category | method   | object              | value        |
+|---------------------------------------------|----------|----------|---------------------|--------------|
+| Context menu: Open link in new tab          | action   | open     | browser_contextmenu | tab          |
 
 #### Limits
 
