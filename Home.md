@@ -21,6 +21,10 @@ https://www.mozilla.org/firefox/focus/
 * [List of good first bugs for new contributors](https://github.com/mozilla-mobile/focus-android/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+bug%22)
 * [Mozilla Community Participation Guidelines](https://www.mozilla.org/en-US/about/governance/policies/participation/)
 
+## Communication
+* Send an email to our public Firefox Focus mailing list: firefox-focus-public@mozilla.com
+* Send an email to our internal Firefox Focus mailing list (mozilla.com email required): firefox-focus@mozilla.com
+
 ## Developer Documentation
 
 * [Architecture decisions](https://github.com/mozilla-mobile/focus-android/wiki/Architecture-Decisions)
