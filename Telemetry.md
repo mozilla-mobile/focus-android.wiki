@@ -1,14 +1,14 @@
 For clients that have "send anonymous usage data" enabled Focus sends a "core" ping and an "event" ping to Mozilla's telemetry service. Sending telemetry can be disabled in the app's settings. Builds of "Focus for Android" have telemetry enabled by default ("opt-out") while builds of "Klar for Android" have telemetry disabled by default.
 
-### Core ping
+# Core ping
 
 Focus for Android creates and tries to send a "core" ping whenever the app goes to the background. This core ping uses the same format as Firefox for Android and is [documented on readthedocs.io](https://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/data/core-ping.html).
 
-### Event ping
+# Event ping
 
 In addition to the core ping an event ping for UI telemetry is generated and sent as soon as the app is sent to the background.
 
-#### Settings
+## Settings
 
 As part of the event ping the most recent state of the user's setting is sent (default values in **bold**):
 
@@ -27,20 +27,18 @@ As part of the event ping the most recent state of the user's setting is sent (d
 
 (*) An **empty string** value indicates "System Default" locale is selected.
 
----
-
-#### Events
+## Events
 
 The event ping contains a list of events ([see event format on readthedocs.io](http://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/collection/events.html)) for the following actions:
 
-##### Sessions
+### Sessions
 
 | Event                                    | category | method     | object | value  |
 |------------------------------------------|----------|------------|--------|--------|
 | Start session (App is in the foreground) | action   | foreground | app    |        |
 | Stop session (App is in the background)  | action   | background | app    |        |
 
-##### Browsing
+### Browsing
 
 | Event                                      | category | method                | object     | value  |
 |--------------------------------------------|----------|-----------------------|------------|--------|
@@ -51,18 +49,27 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Text selection action from third-party app | action   | text_selection_intent | app        |        |
 | Long press on image / link (Context menu)  | action   | long_press            | browser    |        |
 
-##### Custom Tabs
+### Custom Tabs
 
 | Event                     | category | method            | object               | value      | extras     |
 |---------------------------|----------|-------------------|----------------------|------------|------------|
 | Custom tab opened         | action   | intent_custom_tab | app                  |            | `options`* |
-| "Close" button clicked    | action   | click             | custom_tab_close_bu  |            |            |
+| "Close" button clicked    | action   | click             | custom_tab_close_bu  |            | `tabs`*    |
 | "Action" button clicked   | action   | click             | custom_tab_action_bu |            |            |
 | Custom menu item selected | action   | open              | menu                 | custom_tab |            |
 
 (*) `options` is a JSON map of enabled custom tab options as requested by the third-party app, e.g. [hasToolbarColor, hasCloseButton]
 
-##### Context Menu
+(*) `tabs` is a JSON map containing the position of the currently selected tab and the total number of open tabs:
+
+```JavaScript
+{
+  "selected": "2"  // Currently selected tab (Zero-based numbering; -1 if no tab is selected)
+  "total": "5"     // Total number of open tabs
+}
+```
+
+### Context Menu
 
 | Event                                    | category | method      | object               | value        |
 |------------------------------------------|----------|-------------|----------------------|--------------|
@@ -74,7 +81,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Save Image menu item selected            | action   | save        | browser_contextmenu  | image        |
 | Open link in new tab                     | action   | open        | browser_contextmenu  | tab          |
 
-##### Erasing session
+### Erasing session
 
 | Event                                    | category | method      | object        | value        |
 |------------------------------------------|----------|-------------|---------------|--------------|
@@ -84,7 +91,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Notification clicked                     | action   | click       | notification  | erase        |
 | Home screen shortcut clicked             | action   | click       | shortcut      | erase        |
 
-##### Menu
+### Menu
 
 | Event                                       | category | method   | object          | value        |
 |---------------------------------------------|----------|----------|-----------------|--------------|
@@ -94,7 +101,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Open Firefox                                | action   | open     | menu            | firefox      |
 | Open with ... (Show app chooser)            | action   | open     | menu            | selection    |
 
-##### Notification
+### Notification
 
 | Event                                       | category | method   | object              | value        |
 |---------------------------------------------|----------|----------|---------------------|--------------|
@@ -102,14 +109,14 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Action "Open" clicked                       | action   | click    | notification_action | open         |
 | Action "Erase and Open" clicked             | action   | click    | notification_action | erase_open   |
 
-##### Downloads
+### Downloads
 
 | Event                                       | category | method   | object              | value           |
 |---------------------------------------------|----------|----------|---------------------|-----------------|
 | Clicked "Download"                          | action   | click    | download_dialog     | download        |
 | Clicked "Cancel"                            | action   | click    | download_dialog     | cancel          |
 
-##### Add to Home screen
+### Add to Home screen
 
 | Event                                   | category | method   | object                   | value             |
 |-----------------------------------------|----------|----------|--------------------------|-------------------|
@@ -117,20 +124,20 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Clicked "Cancel" in dialog              | action   | click    | add_to_homescreen_dialog | cancel            |
 | Open Focus from Home screen shortcut    | action   | click    | homescreen_shortcut      | open              |
 
-##### Share to Focus Event
+### Share to Focus Event
 
 | Event                                       | category | method   | object              | value           |
 |---------------------------------------------|----------|----------|---------------------|-----------------|
 | Shared URL to Focus                         | action   | share_intent  | app            | url             |
 | Shared Search Terms to Focus                | action   | share_intent  | app            | search          |
 
-##### Settings
+### Settings
 
 | Event                     | category | method   | object     | value        | extras              |
 |---------------------------|----------|----------|------------|--------------|---------------------|
 | Setting changed           | action   | change   | settings   | <key>        | `{ "to": <value> }` |             
 
-##### Firstrun
+### Firstrun
 
 | Event                                       | category | method   | object              | value        |
 |---------------------------------------------|----------|----------|---------------------|--------------|
@@ -140,7 +147,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 (*) Page numbers start at 0. Initially when the firstrun tour is shown an event for the first page (0) is fired.
 
-##### Multitasking / Tabs
+### Multitasking / Tabs
 
 | Event                                      | category | method   | object              | value | extras  |
 |--------------------------------------------|----------|----------|---------------------|-------|---------|
@@ -159,15 +166,13 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 }
 ```
 
----
-
-#### Limits
+## Limits
 
 * An event ping will contain up to but no more than 500 events
 * No more than 40 pings per type (core/event) are stored on disk for upload at a later time
 * No more than 100 pings are sent per day
 
-### Implementation notes
+# Implementation notes
 
 * Event pings are generated (and stored on disk) whenever the onStop() callback of the main activity is triggered. This happens whenever the main screen of the app is no longer visible (The app is in the background or another screen is displayed on top of the app).
 
