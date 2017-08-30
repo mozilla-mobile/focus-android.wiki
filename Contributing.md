@@ -39,4 +39,5 @@ From there Android Studio will compile and install Focus on the emulator or devi
 If you just need to run Focus, select 'app' from the Configurations pull-down menu and press Run button. 
 
 You may need to follow along the first time to grant the app permissions to access the different parts of android such as storage access or the tests will fail.
-(Drafted by 1Jamie)
+
+(Drafted by [1Jamie](https://github.com/1jamie))
