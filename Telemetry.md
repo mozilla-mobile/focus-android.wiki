@@ -83,13 +83,24 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ### Erasing session
 
-| Event                                    | category | method      | object        | value        |
-|------------------------------------------|----------|-------------|---------------|--------------|
-| Floating action button clicked           | action   | click       | erase_button  |              |
-| Back button clicked: Home screen         | action   | click       | back_button   | erase_home   |
-| Back button clicked: Previous app        | action   | click       | back_button   | erase_app    |
-| Notification clicked                     | action   | click       | notification  | erase        |
-| Home screen shortcut clicked             | action   | click       | shortcut      | erase        |
+| Event                                  | category | method      | object              | value      | extras  |
+|----------------------------------------|----------|-------------|---------------------|------------|---------|
+| Floating action button clicked         | action   | click       | erase_button        |            | `tabs`* |
+| Back button clicked: Home screen       | action   | click       | back_button         | erase_home | `tabs`* |
+| Back button clicked: Previous app      | action   | click       | back_button         | erase_app  | `tabs`* |
+| Notification clicked                   | action   | click       | notification        | erase      | `tabs`* |
+| Notification "Erase and Open" click    | action   | click       | notification_action | erase_open | `tabs`* |
+| Home screen shortcut clicked           | action   | click       | shortcut            | erase      | `tabs`* |
+| Erase history in tabs tray             | action   | click       | tabs_tray           | erase      | `tabs`* |
+
+(*) `tabs` is a JSON map containing the position of the currently selected tab and the total number of open tabs:
+
+```JavaScript
+{
+  "selected": "2"  // Currently selected tab (Zero-based numbering; -1 if no tab is selected)
+  "total": "5"     // Total number of open tabs
+}
+```
 
 ### Menu
 
@@ -103,11 +114,20 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ### Notification
 
-| Event                                       | category | method   | object              | value        |
-|---------------------------------------------|----------|----------|---------------------|--------------|
-| Notification clicked (Erase)                | action   | click    | notification        | erase        |
-| Action "Open" clicked                       | action   | click    | notification_action | open         |
-| Action "Erase and Open" clicked             | action   | click    | notification_action | erase_open   |
+| Event                                 | category | method   | object              | value      | extras  |
+|---------------------------------------|----------|----------|---------------------|------------|---------|
+| Notification clicked (Erase)          | action   | click    | notification        | erase      |         |
+| Action "Open" clicked                 | action   | click    | notification_action | open       |         |
+| Action "Erase and Open" clicked       | action   | click    | notification_action | erase_open | `tabs`* |
+
+(*) `tabs` is a JSON map containing the position of the currently selected tab and the total number of open tabs:
+
+```JavaScript
+{
+  "selected": "2"  // Currently selected tab (Zero-based numbering; -1 if no tab is selected)
+  "total": "5"     // Total number of open tabs
+}
+```
 
 ### Downloads
 
