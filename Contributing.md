@@ -34,5 +34,8 @@ To create an emulator:
   4. To run all tests in folder right click on the folder and select run. For individual tests you will do the same but right click on the specific test.
   5. select your emulator or your device connected via ADB
 
-From there Android Studio will compile and install Focus on the emulator or device and start running the tests. If you just need to run Focus, select 'app' from the Configurations pull-down menu and press Run button. 
+From there Android Studio will compile and install Focus on the emulator or device and start running the tests. 
+
+If you just need to run Focus, select 'app' from the Configurations pull-down menu and press Run button. 
+
 You may need to follow along the first time to grant the app permissions to access the different parts of android such as storage access or the tests will fail.
