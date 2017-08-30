@@ -27,6 +27,8 @@ As part of the event ping the most recent state of the user's setting is sent (d
 
 (*) An **empty string** value indicates "System Default" locale is selected.
 
+---
+
 #### Events
 
 The event ping contains a list of events ([see event format on readthedocs.io](http://gecko.readthedocs.io/en/latest/toolkit/components/telemetry/telemetry/collection/events.html)) for the following actions:
@@ -105,15 +107,15 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Event                                       | category | method   | object              | value           |
 |---------------------------------------------|----------|----------|---------------------|-----------------|
 | Clicked "Download"                          | action   | click    | download_dialog     | download        |
-| Clicked "Cancel"                            | action   | click    | download_dialog     | cancel |
+| Clicked "Cancel"                            | action   | click    | download_dialog     | cancel          |
 
 ##### Add to Home screen
 
-| Event                                       | category | method   | object              | value           |
-|---------------------------------------------|----------|----------|---------------------|-----------------|
-| Clicked "Add to Home screen" in dialog      | action | click  | add_to_homescreen_dialog | add_to_homescreen  |
-| Clicked "Cancel" in dialog                  | action   | click    | add_to_homescreen_dialog| cancel |
-| Open Focus from Home screen shortcut        | action   | click    | homescreen_shortcut | open |
+| Event                                   | category | method   | object                   | value             |
+|-----------------------------------------|----------|----------|--------------------------|-------------------|
+| Clicked "Add to Home screen" in dialog  | action   | click    | add_to_homescreen_dialog | add_to_homescreen |
+| Clicked "Cancel" in dialog              | action   | click    | add_to_homescreen_dialog | cancel            |
+| Open Focus from Home screen shortcut    | action   | click    | homescreen_shortcut      | open              |
 
 ##### Share to Focus Event
 
@@ -140,9 +142,24 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ##### Multitasking / Tabs
 
-| Event                                       | category | method   | object              | value        |
-|---------------------------------------------|----------|----------|---------------------|--------------|
-| Context menu: Open link in new tab          | action   | open     | browser_contextmenu | tab          |
+| Event                                      | category | method   | object              | value | extras  |
+|--------------------------------------------|----------|----------|---------------------|-------|---------|
+| Context menu: Open link in new tab         | action   | open     | browser_contextmenu | tab   | `tabs`* |
+| Open the tabs tray                         | action   | show     | tabs_tray           |       |         |
+| Close the tabs tray (back / click outside) | action   | hide     | tabs_tray           |       |         |
+| Switch to tab in tabs tray                 | action   | click    | tabs_tray           | tab   | `tabs`* |
+| Erase history in tabs tray                 | action   | click    | tabs_tray           | erase | `tabs`* |
+
+(*) `tabs` is a JSON map containing the position of the currently selected tab and the total number of open tabs:
+
+```JavaScript
+{
+  "selected": "2"  // Currently selected tab (Zero-based numbering; -1 if no tab is selected)
+  "total": "5"     // Total number of open tabs
+}
+```
+
+---
 
 #### Limits
 
