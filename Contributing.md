@@ -4,7 +4,8 @@
 
 # Translating the app
 
-> TODO
+* Get in touch with the [existing localization team](https://wiki.mozilla.org/L10n:Teams).
+* Localization happens on [Pontoon](https://pontoon.mozilla.org/projects/focus-for-android/).
 
 # Testing the app
 To run automated tests on firefox focus, you will need a few things to get started.
