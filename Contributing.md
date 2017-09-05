@@ -27,6 +27,8 @@ To create an emulator:
         * Camera: None (For both Front and Back)
         * Graphics: Automatic
         * Multi-Core CPU: Unchecked
+
+    8. **Device Testing**: If you wish to run tests on device, you need to enable Developer Options in the Settings menu (this is usually achieved by tapping About Phone -> Build Number 7 times), and enable 'USB Debugging.'  Then connect the phone to PC via USB cable.
           
 4. Your android emulator is now ready to go! Now to run the automated tests!
   1. Click the bottom left corner of Android Studio, and enable "Build Variants."  The Build Variants value should be set to 'focusWebKitDebug'
