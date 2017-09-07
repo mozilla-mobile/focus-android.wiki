@@ -92,6 +92,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Notification "Erase and Open" click    | action   | click       | notification_action | erase_open | `tabs`* |
 | Home screen shortcut clicked           | action   | click       | shortcut            | erase      | `tabs`* |
 | Erase history in tabs tray             | action   | click       | tabs_tray           | erase      | `tabs`* |
+| App removed by user from "recent apps" | action   | click       | recent_apps         | erase      | `tabs`* |
 
 (*) `tabs` is a JSON map containing the position of the currently selected tab and the total number of open tabs:
 
