@@ -6,14 +6,18 @@ Focus and Klar use [Google Play's beta program](https://support.google.com/googl
 
 1. Go to Google Play and search for Firefox Focus or Firefox Klar (Germany, Austria, Switzerland)
 
-2. On the app listing page scroll all the way down until you see a card with the title "Become a beta tester"
+2. On the app listing page scroll all the way down until you see a card with the title "Become a beta tester":
+
+![](http://i.imgur.com/4MespbH.png)
 
 3. Click on "I'm in" and join the beta program.
 
 4. From now on you will receive beta app updates through Google Play (before the official release).
 
-* **Note that beta versions may be unstable.**
-* The beta builds will *replace* your "normal" Focus/Klar build.
-* You can leave the beta program at any time on the app page in Google Play. You will be updated to a regular build again once the official release version is "newer" than the last beta build you have currently installed.
+## What you should know
 
-![](http://i.imgur.com/ySwaQsI.png)
+* Beta versions may be unstable.
+
+* The beta builds will *replace* your "normal" Focus/Klar build.
+
+* You can leave the beta program at any time on the app page in Google Play. You will be updated to a regular build again once the official release version is "newer" than the last beta build you have currently installed.
