@@ -19,6 +19,12 @@ To create an emulator:
         * Multi-Core CPU: Unchecked
 
     8. **Device Testing**: If you wish to run tests on device, you need to enable Developer Options in the Settings menu (this is usually achieved by tapping About Phone -> Build Number 7 times), and enable 'USB Debugging.'  Then connect the phone to PC via USB cable.
+
+     In order to avoid conflict with proprietary Android builds, our test setup uses Nexus devices.  Our CI currently uses the following HW/SW configuration:
+     * Nexus 5X, API 23 simulator
+     * Nexus 5X, API 25 simulator
+     * Nexus 5X, API 25 on-device
+     * Nexus 9, API 23 simulator
           
 4. Your android emulator is now ready to go! Now to run the automated tests!
   1. Click the bottom left corner of Android Studio, and enable "Build Variants."  The Build Variants value should be set to 'focusWebKitDebug'
