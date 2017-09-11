@@ -23,8 +23,8 @@ To create an emulator:
      In order to avoid conflict with proprietary Android builds, our test setup uses Nexus devices.  Our CI currently uses the following HW/SW configuration:
      * Nexus 5X, API 23 simulator
      * Nexus 5X, API 25 simulator
-     * Nexus 5X, API 25 on-device
-     * Nexus 9, API 23 simulator
+     * Google Pixel, API 25 on-device
+     * Nexus 9, API 25 simulator
           
 4. Your android emulator is now ready to go! Now to run the automated tests!
   1. Click the bottom left corner of Android Studio, and enable "Build Variants."  The Build Variants value should be set to 'focusWebKitDebug'
