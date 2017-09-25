@@ -15,3 +15,4 @@
 * Download Focus and test the app and test it. Or [sign up to get beta builds](https://github.com/mozilla-mobile/focus-android/wiki/Beta) from Google Play.
 * File [new issues](https://github.com/mozilla-mobile/focus-android/issues) for all bugs you encounter. Make sure that an issue isn't filed already (via the search).
 * Make sure that your bug report contains: Android version, device name, exact steps to reproduce the issue, a description of what you expect and what actually happens.
+* Try to reproduce issues reported by others and add additional or missing information to the bug reports.
