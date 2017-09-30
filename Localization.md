@@ -38,9 +38,11 @@ New strings are flagged with the [strings-approved](https://github.com/mozilla-m
    sh tools/l10n/export-strings.sh
    ```  
   
-   This will clone the l10n Focus repo into the Focus directory if it doesn't already exist, update to the most recent commit, and create a new branch with the string changes per locale in separate commits. The l10n strings repo will be located at $topsrcdir/l10n-repo, and the new branch will be of the format `export-YYYY-MM-DD`.
+   This will clone the l10n Focus repo into the Focus directory if it doesn't already exist, update to the most recent commit, and create a new branch with the string changes per locale in separate commits. The l10n strings repo will be located at `$topsrcdir/l10n-repo`, and the new branch will be of the format `export-YYYY-MM-DD`.
 
-   Note: Do not be alarmed if there are a lot of whitespace changes unrelated to your string changes - these are a result of different serializers being used when reading/writing the localization files. There may also be changes in the header items, that are related to the metadata changes made by the POEdit editor.
+1. Verify that the changes made to `locales/templates/app.pot` are the strings added.
+
+   Note: Do not be alarmed if there are whitespace changes unrelated to your string changes in the individual language locale files - these are a result of different serializers being used when reading/writing the localization files. There may also be changes in the header items, that are related to the metadata changes made by the POEdit editor.
 
 1. Add your fork as a remote if it doesn't already exist.
 
