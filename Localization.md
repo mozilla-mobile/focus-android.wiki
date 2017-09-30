@@ -10,20 +10,10 @@ New strings are flagged with the [strings-approved](https://github.com/mozilla-m
 
 ### Localization Scripts Setup
 
-1. Python, Pip and Git need to be installed. 
-
-You can optionally set up a virtualenv for running all these scripts in:
-
-```shell
-virtualenv <new_env>
-source <new_env>/bin/activate
-```
-
-Remember to exit the virtualenv when you've finished with everything.
-```shell
-deactivate
-```
-
+1. Python, Pip and Git need to be installed.  
+ 
+ You can optionally set up a virtualenv for running all these scripts in:  
+ 
 1. Install the dependencies.
 
 ```shell
