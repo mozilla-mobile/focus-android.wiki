@@ -12,45 +12,54 @@ New strings are flagged with the [strings-approved](https://github.com/mozilla-m
 
 1. Python, Pip and Git need to be installed.  
  
- You can optionally set up a virtualenv for running all these scripts in:  
- 
+   You can optionally set up a virtualenv for running all these scripts in:  
+   ```shell
+   virtualenv <new_env>
+   source <new_env>/bin/activate
+   ```  
+   
+   Remember to exit the virtualenv when you've finished with everything.  
+   ```shell
+   deactivate
+   ```  
+   
 1. Install the dependencies.
 
-```shell
-pip install -r tools/l10n/android2po/requirements.txt
-```
+   ```shell
+   pip install -r tools/l10n/android2po/requirements.txt
+   ```
 
 ### Export strings for translation
 
 1. You should have a fork of the [focus-android-l10n repo](https://github.com/mozilla-l10n/focus-android-l10n) in order to make a PR.
-
+ 
 1. Export the string changes into a branch against the focus-android-l10n repo.
-```shell
-sh tools/l10n/export-strings.sh
-```
-
-This will clone the l10n Focus repo into the Focus directory if it doesn't already exist, update to the most recent commit, and create a new branch with the string changes per locale in separate commits. The l10n strings repo will be located at $topsrcdir/l10n-repo, and the new branch will be of the format `export-YYYY-MM-DD`.
+   ```shell
+   sh tools/l10n/export-strings.sh
+   ```  
+  
+   This will clone the l10n Focus repo into the Focus directory if it doesn't already exist, update to the most recent commit, and create a new branch with the string changes per locale in separate commits. The l10n strings repo will be located at $topsrcdir/l10n-repo, and the new branch will be of the format `export-YYYY-MM-DD`.
 
 1. Add your fork as a remote if it doesn't already exist.
 
-`git remote add <username> git@github.com:<username>/focus-android-l10n.git`
+   `git remote add <username> git@github.com:<username>/focus-android-l10n.git`
 
 1. Push the branch to your forked repo and make a PR against the mozilla-l10n/focus-android-l10n repo.
 
-`git push <username> <export-branch>`
+   `git push <username> <export-branch>`
 
 ### Import translated strings
 
 1. Fetch the latest changes from the L10N repository and remove all local modifications with the `stringsCleanUpdate` gradle task:
 
-  ```shell
-  ./gradlew stringsCleanUpdate
-  ```
+   ```shell
+   ./gradlew stringsCleanUpdate
+   ```
   
 1. Run the `stringsImport` gradle task to generate the Android XML files.
 
-  ```shell
-  ./gradlew stringsImport
-  ```
+   ```shell
+   ./gradlew stringsImport
+   ```
 
 1. Verify the changes and then commit and push the updated XML files to the app repository.
