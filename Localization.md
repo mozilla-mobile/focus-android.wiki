@@ -54,16 +54,6 @@ New strings are flagged with the [strings-approved](https://github.com/mozilla-m
 
 ### Import translated strings
 
-1. Fetch the latest changes from the L10N repository and remove all local modifications with the `stringsCleanUpdate` gradle task:
-
-   ```shell
-   ./gradlew stringsCleanUpdate
-   ```
-  
-1. Run the `stringsImport` gradle task to generate the Android XML files.
-
-   ```shell
-   ./gradlew stringsImport
-   ```
+1. Run the import script with `sh tools/l10n/import-strings.sh`. This will update the l10n repo (or clone it if it doesn't exist) and import the strings.
 
 1. Verify the changes and then commit and push the updated XML files to the app repository.
