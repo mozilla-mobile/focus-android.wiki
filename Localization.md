@@ -51,6 +51,8 @@ New strings are flagged with the [strings-approved](https://github.com/mozilla-m
 1. Push the branch to your forked repo and make a PR against the mozilla-l10n/focus-android-l10n repo.
 
    `git push <username> <export-branch>`
+    
+    Since many contributors modify the l10n files, you need to make sure to coordinate with the l10n team because a PR can go stale very quickly and result in conflicts.
 
 ### Import translated strings
 
