@@ -40,7 +40,7 @@ See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/And
 
 ## After the release
 
-- After some days release management sets the roll out to 100%
-- Check whether there are new crashes that need to be filed.
-- Tag the last and released RC version additionally with the tag of the release (v1.0-RC2 -> v1.0)
-- Upload signed APKs to the [release page](https://github.com/mozilla-mobile/focus-android/releases)
+- [ ] After some days release management sets the roll out to 100%
+- [ ] Check whether there are new crashes that need to be filed.
+- [ ] Tag the last and released RC version additionally with the tag of the release (v1.0-RC2 -> v1.0)
+- [ ] Upload signed APKs to the [release page](https://github.com/mozilla-mobile/focus-android/releases)
