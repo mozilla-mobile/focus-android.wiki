@@ -1,9 +1,9 @@
 # Writing code
 
-* Start by looking for issue marked with [good first bug](https://github.com/mozilla-mobile/focus-android/labels/good%20first%20bug)
+* Start by looking for issues marked with the [good first bug label](https://github.com/mozilla-mobile/focus-android/labels/good%20first%20bug)
 * Join the #focus channel on irc.mozilla.org and get in contact with us.
 * Comment on the issue if you would like to work on it.
-* If you want to work on a new feature then always file an issue first so that all teams (product, ux, engineering) can comment on it and so that it can be assigned to a milestone. Pull requests for unsolicited features are unlikely to get merged.
+* If you want to work on a new feature then always file an issue first so that all teams (product, ux, engineering) can comment on it and so that it can be assigned to a milestone. **Pull requests for unsolicited features are unlikely to get merged.**
 
 # Translating the app
 
@@ -12,7 +12,7 @@
 
 # Testing the app
 
-* Download Focus and test the app and test it. Or [sign up to get beta builds](https://github.com/mozilla-mobile/focus-android/wiki/Beta) from Google Play.
+* Download Focus and test the app. Or [sign up to get beta builds](https://github.com/mozilla-mobile/focus-android/wiki/Beta) from Google Play.
 * File [new issues](https://github.com/mozilla-mobile/focus-android/issues) for all bugs you encounter. Make sure that an issue isn't filed already (via the search).
 * Make sure that your bug report contains: Android version, device name, exact steps to reproduce the issue, a description of what you expect and what actually happens.
 * Try to reproduce issues reported by others and add additional or missing information to the bug reports.
