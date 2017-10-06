@@ -16,12 +16,12 @@ See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/And
 
 ## L10N sign-off
 
-- [ ] Import latest strings from L10N repository
+- [ ] Import latest strings from L10N repository (into the milestone branch)
 - [ ] Remove locales that should not ship from the milestone branch
 
 ## Submission
 
-- [ ] Tag RC version in Github. For 1.0 the tag would be v1.0-RC1
+- [ ] Tag first RC version in Github. For 1.0 the tag would be v1.0-RC1
 - [ ] Build release versions of Klar and Focus
 - [ ] Create Bugzilla bug for signing and uploading the builds
 - [ ] Let release management upload the builds to the Alpha channel (internal distribution)
