@@ -105,14 +105,23 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ### Menu
 
-| Event                                       | category | method   | object          | value        |
-|---------------------------------------------|----------|----------|-----------------|--------------|
-| Enable/Disable content blocking for session | action   | click    | blocking_switch | true/false   |
-| Share URL with third-party app              | action   | share    | menu            |              |
-| Open default app for URL                    | action   | open     | menu            | default      |
-| Open Firefox                                | action   | open     | menu            | firefox      |
-| Open with ... (Show app chooser)            | action   | open     | menu            | selection    |
-| "Download Firefox" clicked (in app chooser) | action   | install  | app             | firefox      |
+| Event                                       | category | method   | object          | value        | extras  |
+|---------------------------------------------|----------|----------|-----------------|--------------|----------|
+| Enable/Disable content blocking for session | action   | click    | blocking_switch | true/false   |          |
+| Share URL with third-party app              | action   | share    | menu            |              |          |
+| Open default app for URL                    | action   | open     | menu            | default      |          |
+| Open Firefox                                | action   | open     | menu            | firefox      |          |
+| Open with ... (Show app chooser)            | action   | open     | menu            | selection    |          |
+| "Download Firefox" clicked (in app chooser) | action   | install  | app             | firefox      |          |
+| "What's new"                                | action   | click    | menu            | whats_new    | `state`* |
+
+(*) `state` is a JSON map containing information about whether the menu item was highlighted:
+
+```JavaScript
+{
+  "highlight":  "true" // Whether the menu item was highlighted or not
+}
+```
 
 ### Notification
 
