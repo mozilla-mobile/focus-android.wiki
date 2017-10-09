@@ -119,7 +119,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ```JavaScript
 {
-  "highlight":  "true" // Whether the menu item was highlighted or not
+  "highlighted":  "true" // Whether the menu item was highlighted or not
 }
 ```
 
