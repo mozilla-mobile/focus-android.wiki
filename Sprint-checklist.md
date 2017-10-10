@@ -31,7 +31,7 @@ See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/And
 ## During Beta
 
 - [ ] Check Google Play for new crashes. File issues and triage.
-- [ ] If bugs are considered release blocker then fix them on master and the milestone branch
+- [ ] If bugs are considered release blocker then fix them on master and the milestone branch (cherry-pick / uplift)
 - [ ] If needed tag a new RC version (e.g. v1.0-RC2) and follow the submission checklist again.
 
 ## Release
