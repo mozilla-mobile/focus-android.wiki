@@ -58,10 +58,14 @@ New strings are flagged with the [strings-approved](https://github.com/mozilla-m
 
 1. Run the import script with `sh tools/l10n/import-strings.sh`. This will update the l10n repo (or clone it if it doesn't exist) and import the strings.
 
-    Some problems:
-    * [values-<locale>/strings.xml] missing placeholder in translation, key: <key_name>
-        * This is an error. A placeholder (%1$s) was omitted in the translation. Remove the problematic line/string from the file (it will default to the non-localized string).
-    * [values-<locale>/strings.xml] number of placeholders not matching, key: <key_name>
-        * This is just a warning, and no action needs to be taken.
+    Troubleshooting:
+    
+    `[values-<locale>/strings.xml] missing placeholder in translation, key: <key_name>`
+        
+    * This is an error. A placeholder (%1$s) was omitted in the translation. Remove the problematic line/string from the file (it will default to the non-localized string).
+    
+    `[values-<locale>/strings.xml] number of placeholders not matching, key: <key_name>`
+       
+    * This is just a warning, and no action needs to be taken.
 
 1. Verify the changes and then commit and push the updated XML files to the app repository.
