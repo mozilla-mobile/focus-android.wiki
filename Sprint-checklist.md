@@ -17,7 +17,7 @@ See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/And
 ## L10N sign-off
 
 - [ ] Import latest strings from L10N repository (into the milestone branch)
-- [ ] Remove locales that should not ship from the milestone branch
+- [ ] If l10n has said that locales should be removed from shipping, remove those locales from the milestone branch. Otherwise, release should include all locales.
 
 ## Submission
 
