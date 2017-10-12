@@ -6,7 +6,7 @@ For converting between Android XML files and Gettext PO files (to be consumed by
 
 ### Adding strings for translation
 
-New strings are flagged with the [strings-approved](https://github.com/mozilla-mobile/focus-android/labels/strings-approved) label. These strings should be added to [app/src/main/res/values/strings.xml](https://github.com/mozilla-mobile/focus-android/blob/master/app/src/main/res/values/strings.xml) - include localization notes if necessary for clarity. Remove the `strings-approved` label once the strings have been added.
+New strings are flagged with the [strings-approved](https://github.com/mozilla-mobile/focus-android/labels/strings-approved) label, and should be slated for the current milestone. These strings should be added to [app/src/main/res/values/strings.xml](https://github.com/mozilla-mobile/focus-android/blob/master/app/src/main/res/values/strings.xml) - include localization notes if necessary for clarity. Remove the `strings-approved` label once the strings have been added.
 
 ### Localization Scripts Setup
 
