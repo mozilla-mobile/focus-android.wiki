@@ -22,7 +22,7 @@ https://www.mozilla.org/firefox/focus/
 * [Mozilla Community Participation Guidelines](https://www.mozilla.org/en-US/about/governance/policies/participation/)
 
 ## Communication
-* Send an email to our public Firefox Focus mailing list: firefox-focus-public@mozilla.com
+* Send an email to our [public Firefox Focus mailing list](https://mail.mozilla.org/listinfo/firefox-focus-public): firefox-focus-public@mozilla.com
 * Send an email to our internal Firefox Focus mailing list (mozilla.com email required): firefox-focus@mozilla.com
 
 ## Developer Documentation
