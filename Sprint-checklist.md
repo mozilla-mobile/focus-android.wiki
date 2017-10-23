@@ -12,7 +12,7 @@ See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/And
 
 ## Feature complete
 
-- [ ] Create a branch for the current milestone. After that master is tracking the next milestone. Usually done on the Monday after feature complete on Friday.
+- [ ] Create a branch for the current milestone and protect it through Settings on the repo (need admin privileges). After that master is tracking the next milestone. Usually done on the Monday after feature complete on Friday.
 
 ## L10N sign-off
 
