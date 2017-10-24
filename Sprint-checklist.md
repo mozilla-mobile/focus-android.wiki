@@ -28,6 +28,7 @@ See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/And
 - [ ] Let release management upload the builds to the Alpha channel (internal distribution)
 - [ ] If the builds passed a smoke test let release management promote the build to the beta channel (public distribution)
 - [ ] Upload the APK to the [releases page](https://github.com/mozilla-mobile/focus-android/releases).
+- [ ] Upload the APK to archive.mozilla.org into a folder with the name of the version (e.g. /android/focus/2.2-RC1) (S3 bucket)
 
 ## During Beta
 
@@ -45,3 +46,4 @@ See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/And
 - [ ] Check whether there are new crashes that need to be filed.
 - [ ] Tag the last and released RC version additionally with the tag of the release (v1.0-RC2 -> v1.0)
 - [ ] Upload signed APKs to the [release page](https://github.com/mozilla-mobile/focus-android/releases)
+- [ ] Upload the APK to archive.mozilla.org (S3 bucket) into a folder named like a release (e.g. /android/focus/2.2) and replace the APKs in /android/focus/latest/. Builds from the "latest" folder are linked from the mozilla.org website.
