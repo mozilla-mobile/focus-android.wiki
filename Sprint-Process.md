@@ -6,7 +6,7 @@ Focus follows a 2-week sprint cycle with 6-week milestone releases. Dot-releases
 * Remaining open engineering issues for [rest of (6-week) milestone](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP2%20NOT%20ux%20in%3Atitle%20)
 
 ## [Triage](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20-label%3AP1%20-label%3AP2%20-label%3AP3%20-label%3AP4%20-label%3AP5%20) - Weekly
-All bugs that do not have a `P1`, `P2`... label will be triaged every week, and assigned a Priority label (P1, P2...)
+All bugs that do not have a `P1`, `P2`... label will be triaged every week, and assigned a Priority label (P1, P2, P3...)
 
 ## Sprint Planning - 2 weeks
 Every 2 weeks to decide what will go into the upcoming sprint, i.e., promote P2 issues to P1. After every release, this meeting is for deciding what goes into the upcoming milestone - add issues to the milestone and set them as P2.
