@@ -1,6 +1,6 @@
 Focus follows a 2-week sprint cycle with 6-week milestone releases. Dot-releases with bugfixes are released every two weeks.
 
-## [Triage](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=-label%3AP1%20-label%3AP2%20-label%3AP3%20-label%3AP4%20-label%3AP5) - Weekly
+## [Triage](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20-label%3AP1%20-label%3AP2%20-label%3AP3%20-label%3AP4%20-label%3AP5%20) - Weekly
 All bugs that do not have a `P1`, `P2`... label will be triaged every week, and assigned a Priority label (P1, P2...)
 
 ## Sprint Planning - 2 weeks
