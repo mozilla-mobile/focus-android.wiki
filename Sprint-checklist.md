@@ -16,14 +16,14 @@ See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/And
 
 ## L10N sign-off
 
-- [ ] Import latest strings from L10N repository (into the milestone branch)
+- [ ] Import latest strings from L10N repository (into the milestone branch) [Thursday after code-freeze]
 - [ ] If l10n has said that locales should be removed from shipping, remove those locales from the milestone branch. Otherwise, release should include all locales.
 
 ## Submission
 
 - [ ] Tag first RC version in Github. For 1.0 the tag would be v1.0-RC1
 - [ ] Build release versions of Klar and Focus
-- [ ] Create Bugzilla bug for signing and uploading the builds
+- [ ] Create a [Bugzilla bug](https://bugzilla.mozilla.org/enter_bug.cgi?format=__default__&product=Release%20Engineering&cloned_bug_id=1408386) for signing and uploading the builds [Friday after code release]. Include the planned dates for Beta and Release release, from the [train schedule](https://wiki.mozilla.org/Mobile/Focus/Android/Train_Schedule).
 - [ ] Let release engineering sign the builds and upload the signed builds to Bugzilla
 - [ ] Let release management upload the builds to the Alpha channel (internal distribution)
 - [ ] If the builds passed a smoke test let release management promote the build to the beta channel (public distribution)
