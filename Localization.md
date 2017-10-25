@@ -8,7 +8,7 @@ For converting between Android XML files and Gettext PO files (to be consumed by
 
 New strings are flagged with the [strings-approved](https://github.com/mozilla-mobile/focus-android/labels/strings-approved) label, and should be slated for the current milestone. These strings should be added to [app/src/main/res/values/strings.xml](https://github.com/mozilla-mobile/focus-android/blob/master/app/src/main/res/values/strings.xml) - include localization notes if necessary for clarity. Remove the `strings-approved` label once the strings have been added.
 
-If you're replacing or deleting a string, you also need to ***export*** and then ***import*** strings again. (For now, the import script resets the state of the l10n repo so you need to comment out the lines of `import-strings.sh` that hard-reset the l10n repo.)
+If you're replacing or deleting a string, you also need to **export** and then **import** strings again. (For now, the import script resets the state of the l10n repo so you need to comment out the lines of `import-strings.sh` that hard-reset the l10n repo.)
 
 ### Localization Scripts Setup
 
