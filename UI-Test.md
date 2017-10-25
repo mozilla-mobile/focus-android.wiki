@@ -37,7 +37,7 @@ From there Android Studio will compile and install Focus on the emulator or devi
 
 If you just need to run Focus, select '**app**' from the **Configurations** pull-down menu and press Run button. 
 
-You may need to follow along the first time to grant the app permissions to access the different parts of android such as storage access or the tests will fail.
+You may need to follow along the first time to grant the app permissions to access the different parts of android such as storage access or the tests will fail, or manually turn on Storage permissions for Focus.
 
 It should be noted that not all tests will pass in simulator environment. Those tests are designed to run on our CI setup, and while most will not have issues, **BadURLTest** will fail on vanilla simulator environment where no Google Play store is installed, because it'll try to decode market:// url.  Also, **AdBlockingTest** is suppressed, because while it passed locally, it was failing on our CI due to the network setup. I have left the test script intact for future references.
 
