@@ -16,9 +16,9 @@ See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/And
 
 ## L10N sign-off
 
-- [ ] Add any locales that l10n says has reached 100%. See [localization instructions](https://github.com/mozilla-mobile/focus-android/wiki/Localization)
+- [ ] Add any locales that l10n says has reached 100%. See [localization instructions](https://github.com/mozilla-mobile/focus-android/wiki/Localization).
 - [ ] Import latest strings from L10N repository (into the milestone branch) [Thursday after code-freeze]
-- [ ] If l10n has said that locales should be removed from shipping, remove those locales from the milestone branch. Otherwise, release should include all locales.
+- [ ] If l10n has said that locales should be removed from shipping, remove those locales from the milestone branch. Otherwise, release should include all currently-shipping locales.
 
 ## Submission
 
