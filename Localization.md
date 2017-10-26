@@ -1,16 +1,14 @@
 Firefox Focus for Android is getting localized on [Pontoon](https://pontoon.mozilla.org/projects/focus-for-android/).
 
-## Updating translations
-
 For converting between Android XML files and Gettext PO files (to be consumed by Pontoon) we use a local, slightly modified version of [android2po](https://github.com/miracle2k/android2po) (See `tools/l10n/android2po`).
 
-### Adding strings for translation
+## Adding strings for translation
 
 New strings are flagged with the [strings-approved](https://github.com/mozilla-mobile/focus-android/labels/strings-approved) label, and should be slated for the current milestone. These strings should be added to [app/src/main/res/values/strings.xml](https://github.com/mozilla-mobile/focus-android/blob/master/app/src/main/res/values/strings.xml) - include localization notes if necessary for clarity. Remove the `strings-approved` label once the strings have been added.
 
 If you're replacing or deleting a string, you also need to **export** and then **import** strings again. (For now, the import script resets the state of the l10n repo so you need to comment out the lines of `import-strings.sh` that hard-reset the l10n repo.)
 
-### Localization Scripts Setup
+## Localization Scripts Setup
 
 1. Python, Pip and Git need to be installed.  
  
@@ -31,7 +29,7 @@ If you're replacing or deleting a string, you also need to **export** and then *
    pip install -r tools/l10n/android2po/requirements.txt
    ```
 
-### Export strings for translation
+## Exporting strings for translation
 
 1. You should have a fork of the [focus-android-l10n repo](https://github.com/mozilla-l10n/focus-android-l10n) in order to make a PR.
  
@@ -56,7 +54,7 @@ If you're replacing or deleting a string, you also need to **export** and then *
     
     Since many contributors modify the l10n files, you need to make sure to coordinate with the l10n team because a PR can go stale very quickly and result in conflicts.
 
-### Import translated strings
+## Importing translated strings
 
 1. Run the import script with `sh tools/l10n/import-strings.sh`. This will update the l10n repo (or clone it if it doesn't exist) and import the strings.
 
@@ -71,3 +69,7 @@ If you're replacing or deleting a string, you also need to **export** and then *
     * This is just a warning, and no action needs to be taken.
 
 1. Verify the changes and then commit and push the updated XML files to the app repository.
+
+## Adding new locales
+
+`tools/l10n/locales.py` is the master list for the locales that will be included in the release. Usually, the locales that need to be added are already included in `ADDITIONAL_SCREENSHOT_LOCALES`, so they just need to be moved to `RELEASE_LOCALES`.
