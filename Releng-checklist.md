@@ -21,7 +21,7 @@ See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/And
 
 ## Submission
 
-- [ ] Tag first RC version in Github. For 1.0 the tag would be v1.0-RC1. This will kick off a build of the branch. The format for the Taskcluster task is https://github.taskcluster.net/v1/repository/mozilla-mobile/focus-android/<milestone-branch>/latest .
+- [ ] Tag first RC version in Github. For 1.0 the tag would be v1.0-RC1. This will kick off a build of the branch. The format for the Taskcluster task is `https://github.taskcluster.net/v1/repository/mozilla-mobile/focus-android/<milestone-branch>/latest`.
 - [ ] Create a [Bugzilla bug](https://bugzilla.mozilla.org/enter_bug.cgi?format=__default__&product=Release%20Engineering&cloned_bug_id=1408386) for signing and uploading the builds [Friday after code release]. Include the planned dates for Beta and Release release, from the [train schedule](https://wiki.mozilla.org/Mobile/Focus/Android/Train_Schedule).
 - [ ] Let release engineering sign the builds and upload the signed builds to Bugzilla
 - [ ] Let release management upload the builds to the Alpha channel (internal distribution)
