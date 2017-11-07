@@ -3,12 +3,12 @@ Focus follows a 2-week sprint cycle with 6-week milestone releases. Dot-releases
 ## Issue naming and labels
 
 ### Labels
-* P1: Open engineering issues for [current (2-week) sprint](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP1%20NOT%20%5Bux%5D%20in%3Atitle%20)
-* P2: Remaining open engineering issues for [rest of (6-week) milestone](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP2%20NOT%20%5Bux%5D%20in%3Atitle%20)
-* Addressed: Label for excluding items from triage. Should be used for [meta] items.
+* `P1`: Open engineering issues for [current (2-week) sprint](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP1%20NOT%20%5Bux%5D%20in%3Atitle%20)
+* `P2`: Remaining open engineering issues for [rest of (6-week) milestone](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP2%20NOT%20%5Bux%5D%20in%3Atitle%20)
+* `Addressed`: Label for excluding items from triage. Should be used for [meta] items.
 
-* P1 (UX): Open engineering issues for [current (2-week) sprint](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP1%20ux%20in%3Atitle%20)
-* P2 (UX): Remaining open engineering issues for [rest of (6-week) milestone](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP2%20ux%20in%3Atitle%20)
+* `P1` + UX: Open UX issues for [current (2-week) sprint](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP1%20ux%20in%3Atitle%20)
+* `P2` + UX: Remaining open UX issues for [rest of (6-week) milestone](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3AP2%20ux%20in%3Atitle%20)
 
 ### Issue Prefixes
 * `[meta]`: larger issues that need to be broken down, into a `[breakdown]` issue and issues for its smaller parts. This should include a checklist of all the issues (including the `[breakdown]` issue).
