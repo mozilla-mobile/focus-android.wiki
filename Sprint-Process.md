@@ -27,6 +27,6 @@ Deciding what goes into a sprint, promote P2 issues to P1. After every release, 
 Handling Triage overflow, or adding to the contributor bug lists, or looking at milestone lists.
 
 
-## Roadmap Planning - Monthly
-Plan and prioritize features.
+## Roadmap Planning - every 6 weeks
+Plan and prioritize features, and an update will be emailed out.
 
