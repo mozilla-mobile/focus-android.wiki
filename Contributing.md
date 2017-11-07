@@ -6,6 +6,7 @@
 * Comment on the issue if you would like to work on it.
 * If you want to work on a new feature then always file an issue first so that all teams (product, ux, engineering) can comment on it and so that it can be assigned to a milestone. **Pull requests for unsolicited features are unlikely to get merged.**
 * When you open a pull request, please also include a screenshot if there are UI changes, so UX can also do a visual review.
+* Include a "Closes #<issue-number>" as part of your first commit message so it's auto-linked to the issue.
 
 # Translating the app
 
