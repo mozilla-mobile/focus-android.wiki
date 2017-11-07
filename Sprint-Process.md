@@ -29,5 +29,5 @@ Handling Triage overflow, or adding to the contributor bug lists, or looking at 
 
 
 ## Roadmap Planning - monthly
-Plan and prioritize features, and an update will be emailed out.
+Plan and prioritize features for upcoming milestones, and an update will be emailed out.
 
