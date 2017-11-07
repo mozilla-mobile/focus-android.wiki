@@ -16,7 +16,7 @@ See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/And
 
 ## L10N sign-off
 
-- [ ] Import latest strings from L10N repository (into the milestone branch) [Thursday after code-freeze]
+- [ ] Import latest strings from L10N repository (into both the milestone branch and master) [Thursday after code-freeze]
 - [ ] Add any additional locales that l10n says have reached their threshhold for shipping. See [localization instructions](https://github.com/mozilla-mobile/focus-android/wiki/Localization). If l10n has said that locales should be removed from shipping, remove those locales. Otherwise, release should include all currently-shipping locales.
 
 ## Submission
