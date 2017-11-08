@@ -1,27 +1,31 @@
 See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/Android/Train_Schedule)
 
-## Sprint start
+## Overview ##
+Code freeze for a milestone is the *second Friday of the sprint*, and most of releng (except the first step) happens between *Monday and and Thursday (of the next milestone)*, with the *Beta release Thursday*. Beta should be promoted to Release on the release date.
+
+## Sprint start [1st week of milestone]
 
 - [ ] Update versionName in build.gradle for the next milestone (preliminary version number)
 
-## String freeze (Wednesday, 1st week)
+## Feature complete [Monday, 1st week of next milestone]
+
+- [ ] Create a branch for the current milestone and protect it through Settings on the repo (need admin privileges). After that master is tracking the next milestone. Usually done on the Monday after feature complete on Friday.
+
+## L10N sign-off and final string Import [Wednesday, 1st week of next milestone]
+This step should happen before the string Export (next step) to avoid conflicts with new strings.
+
+Land these commits into the milestone branch:
+- [ ] Import latest strings from L10N repository
+- [ ] Add any additional locales that l10n says have reached their threshold for shipping. See [localization instructions](https://github.com/mozilla-mobile/focus-android/wiki/Localization). If l10n has said that locales should be removed from shipping, remove those locales. Otherwise, release should include all currently-shipping locales.
+- [ ] Cherry pick the commits above into the master branch
+
+## String freeze and string Export [Wednesday, 1st week of next milestone]
 
 - [ ] Make sure all issues with label "strings needed" have strings assigned and the label updated to "strings approved"
 - [ ] Pre-land all strings for features that have not been implemented yet
 - [ ] Export strings and open PR in the L10N repository
 
-## Feature complete (EoD Friday, 2nd week)
-
-- [ ] Create a branch for the current milestone and protect it through Settings on the repo (need admin privileges). After that master is tracking the next milestone. Usually done on the Monday after feature complete on Friday.
-
-## L10N sign-off (Thursday, after sprint)
-
-Land these commits into the milestone branch:### 
-- [ ] Import latest strings from L10N repository
-- [ ] Add any additional locales that l10n says have reached their threshold for shipping. See [localization instructions](https://github.com/mozilla-mobile/focus-android/wiki/Localization). If l10n has said that locales should be removed from shipping, remove those locales. Otherwise, release should include all currently-shipping locales.
-- [ ] Cherry pick the commits above into the master branch
-
-## Submission (Thursday, after sprint)
+## Beta Submission [Thursday, 1st week of next milestone]
 
 - [ ] Tag first RC version in Github. For 1.0 the tag would be v1.0-RC1. This will kick off a build of the branch. The format for the Taskcluster task is `https://github.taskcluster.net/v1/repository/mozilla-mobile/focus-android/<milestone-branch>/latest`, or you can see it in the mouseover of the CI badge of the branch in the commits view.
     
