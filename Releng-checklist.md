@@ -9,7 +9,10 @@ Code freeze for a milestone is the *second Friday of the sprint*, and most of re
 
 ## Feature complete [Monday, 1st week of next milestone]
 
-- [ ] Create a branch for the current milestone and protect it through Settings on the repo (need admin privileges). After that master is tracking the next milestone. Usually done on the Monday after feature complete on Friday.
+- [ ] Create a branch for the *current* milestone and protect it through Settings on the repo (need admin privileges). After that master is tracking the next milestone. Usually done on the Monday after feature complete on Friday.
+- [ ] Create an issue in the *current* milestone: "What's New Entry for [release]" to track work for the SUMO page ([example](https://github.com/mozilla-mobile/focus-android/issues/1670)).
+- [ ] Create an issue in the *upcoming* milestone: "Releng for [release]" and copy this checklist into it. Assign the next assignee ([example](https://github.com/mozilla-mobile/focus-android/issues/1535)).
+
 
 ## L10N sign-off and final string Import [Wednesday, 1st week of next milestone]
 This step should happen before the string Export (next step) to avoid conflicts with new strings.
