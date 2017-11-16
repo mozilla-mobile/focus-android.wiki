@@ -1,4 +1,13 @@
-# Contributing to Focus for Android
+# Contributing to Focus/Klar for Android
+
+Thank you for taking the time to contribute to 🔥 🦊 Focus/Klar! 🎉 👍  
+
+## Filing bugs
+
+* 📱 Please include the Android device and Android version you are using 
+* 🌐 Posting [your user agent](https://duckduckgo.com/?q=my+user+agent) can help us debug problems.
+* 📓 Include a list of steps to reproduce the issue
+* 🔬 State what behavior you expected and what the actual behavior is on your device
 
 ## Writing code
 
