@@ -22,16 +22,24 @@ Today we still use it to:
 
 Travis was added as second CI system after buddybuild. It allowed us to integrate third-party tools like sputnik and codecov (see blow) more easily as they explicitly supported travis. In addition to that running some of the tasks on travis took load from buddybuild where we share limited resources with other mobile teams.
 
+Today we use travis to:
+* Build, test and run code tools for all master commits and pull requests (including contributor PRs).
+* Execute sputnik for posting automated code feedback in pull requests
+* Execute codecov for monitoring our code coverage
+
+### Resources
+
+* [https://travis-ci.org/mozilla-mobile/focus-android](Travis build log for Focus/Klar)
+* [Travis configuration in repo](https://github.com/mozilla-mobile/focus-android/blob/master/.travis.yml)
+
 ## Taskcluster
 
-
-
 # Third-party tools
+
+# Third-party services
 
 ## Sputnik
 
 ## Codecov
-
-# Tools run on CI servers
 
 # Automated processes
