@@ -29,8 +29,8 @@ Today we use travis to:
 
 ### Resources
 
-* [https://travis-ci.org/mozilla-mobile/focus-android](Travis build log for Focus/Klar)
-* [https://github.com/mozilla-mobile/focus-android/blob/master/.travis.yml](Travis configuration in repo)
+* [Travis build log for Focus/Klar](https://travis-ci.org/mozilla-mobile/focus-android)
+* [Travis configuration in repo](https://github.com/mozilla-mobile/focus-android/blob/master/.travis.yml)
 
 ## Taskcluster
 
