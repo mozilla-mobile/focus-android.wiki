@@ -2,6 +2,46 @@ This is a collection of records for "architecturally significant" decisions. [Wh
 
 ---
 
+# Observing state (LiveData)
+
+* **ADR-3**
+* Status: Accepted
+* Affected version: 2.0+
+
+## Context
+
+> TODO
+
+## Decision
+
+> TODO
+
+## Consequences
+
+> TODO
+
+---
+
+# Browser engine: GeckoView vs. WebView
+
+* **ADR-2**
+* Status: Accepted
+* Affected app versions: 1.0+
+
+## Context
+
+> TODO
+
+## Decision
+
+> TODO
+
+## Consequences
+
+> TODO
+
+---
+
 # Minimum supported Android version: 5.0+ (API 21+)
 
 * **ADR-1**
