@@ -147,6 +147,13 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Clicked "Download"                          | action   | click    | download_dialog     | download        |
 | Clicked "Cancel"                            | action   | click    | download_dialog     | cancel          |
 
+### Open Focus From Icon
+
+| Event                                       | category | method   | object              | value           |
+|---------------------------------------------|----------|----------|---------------------|-----------------|
+| Launched Focus From Icon                    | action   | click    | app_icon            | open            |
+| Resume Focus From Icon                      | action   | click    | app_icon            | resume          |
+
 ### Add to Home screen
 
 | Event                                   | category | method   | object                   | value             |
