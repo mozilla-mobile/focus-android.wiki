@@ -173,7 +173,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 | Event                     | category | method   | object     | value        | extras              |
 |---------------------------|----------|----------|------------|--------------|---------------------|
-| Setting changed           | action   | change   | settings   | <key>        | `{ "to": <value> }` |             
+| Setting changed           | action   | change   | setting    | <key>        | `{ "to": <value> }` |             
 
 ### Firstrun
 
