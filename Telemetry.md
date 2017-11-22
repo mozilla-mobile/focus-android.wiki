@@ -48,6 +48,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Link from third-party app                  | action   | intent_url            | app        |        |
 | Text selection action from third-party app | action   | text_selection_intent | app        |        |
 | Long press on image / link (Context menu)  | action   | long_press            | browser    |        |
+| "Pull to refresh"                          | action   | swipe                 | browser    | reload |
 
 ### Custom Tabs
 
@@ -114,6 +115,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Open with ... (Show app chooser)            | action   | open     | menu            | selection    |          |
 | "Download Firefox" clicked (in app chooser) | action   | install  | app             | firefox      |          |
 | "What's new"                                | action   | click    | menu            | whats_new    | `state`* |
+| Reload current page                         | action   | click    | menu            | reload       |          |
 
 (*) `state` is a JSON map containing information about whether the menu item was highlighted:
 
