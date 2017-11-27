@@ -35,4 +35,4 @@ https://www.mozilla.org/firefox/focus/
 
 ## Product Management
 * [Roadmap](https://github.com/mozilla-mobile/focus-android/projects/2)
-* [Release schedule 2017](https://wiki.mozilla.org/Mobile/Focus/Android/Train_Schedule)
+* [Release schedule 2018](https://wiki.mozilla.org/Mobile/Focus/Android/Train_Schedule)
