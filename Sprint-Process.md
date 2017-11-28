@@ -24,7 +24,7 @@ Focus follows a 2-week sprint cycle with 6-week milestone releases. Dot-releases
     These do NOT get a P* label, but should be in a milestone.
 * `[breakdown]`: issue to track the work of breaking down a larger bug
 
-## [Triage](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20-label%3AP1%20-label%3AP2%20-label%3AP3%20-label%3AP4%20-label%3AP5%20-label%3Aaddressed%20) - Weekly
+## [Triage](https://github.com/mozilla-mobile/focus-android/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3Aaddressed+-label%3Ablocked) - Weekly
 All bugs that do not have a `P1`, `P2`... or `addressed` label will be triaged every week, and assigned a Priority label (P1, P2, P3...)
 
 ## Weekly Bug management (alternating)
