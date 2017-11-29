@@ -49,6 +49,7 @@ So far we use taskcluster to:
 * PMD
 * Android lint
 * checkstyle
+* detekt
 
 # Third-party services
 
