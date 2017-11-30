@@ -51,7 +51,8 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Text selection action from app         | action   | text_selection_intent | app        |        |            |
 | Long press on image / link             | action   | long_press            | browser    |        |            |
 | "Pull to refresh"                      | action   | swipe                 | browser    | reload |            |
-
+| Autofill popup is shown                | action   | show                  | autofill   |        |            |
+| Autofill performed                     | action   | click                 | autofill   |        |            |
 
 (*) `options` is a JSON map containing:
 
