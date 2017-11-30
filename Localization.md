@@ -54,17 +54,19 @@ If you're replacing or deleting a string, you also need to **export** and then *
     
     Since many contributors modify the l10n files, you need to make sure to coordinate with the l10n team because a PR can go stale very quickly and result in conflicts.
 
-## Importing translated strings
+## Manually importing translated strings
+
+There is a Taskcluster script to do this twice a week, but here are the instructions if you need to manually import strings.
 
 1. Run the import script with `sh tools/l10n/import-strings.sh`. This will update the l10n repo (or clone it if it doesn't exist) and import the strings.
 
     Troubleshooting:
     
-    `[values-<locale>/strings.xml] missing placeholder in translation, key: <key_name>`
+    `Error: [values-<locale>/strings.xml] missing placeholder in translation, key: <key_name>`
         
-    * This is an error. A placeholder (%1$s) was omitted in the translation. Remove the problematic line/string from the file (it will default to the non-localized string).
+    * This is an error. A placeholder (%1$s) was omitted in the translation. Remove the problematic line/string from the file (it will default to the non-localized string). Also file a [bug](https://bugzilla.mozilla.org/enter_bug.cgi?product=Mozilla%20Localizations) and select the appropriate locale, and cc delphine on the bug.
     
-    `[values-<locale>/strings.xml] number of placeholders not matching, key: <key_name>`
+    `Warning: [values-<locale>/strings.xml] number of placeholders not matching, key: <key_name>`
        
     * This is just a warning, and no action needs to be taken.
 
