@@ -59,7 +59,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 {
   "autocomplete": true,  // Was the URL autocompleted?
   "source":  "default",  // Which autocomplete list was used ("default" or "custom")?  (Only present if autocomplete is true)
-  "total": 25            // Total number of items on the used autocomplete list
+  "total": 25            // Total number of items in the used autocomplete list (Only present if autocomplete is true)
 }
 ```
 
