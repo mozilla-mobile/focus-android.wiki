@@ -42,15 +42,15 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ### Browsing
 
-| Event                                  | category | method                | object     | value  | extras.   |
-|----------------------------------------|----------|-----------------------|------------|--------|-----------|
-| URL entered                            | action   | type_url              | search_bar |        | `options` |
-| Search entered                         | action   | type_search           | search_bar |        |           |
-| Search hint clicked ("Search for ..")  | action   | select_query          | search_bar |        |           |
-| Link from third-party app              | action   | intent_url            | app        |        |           |
-| Text selection action from app         | action   | text_selection_intent | app        |        |           |
-| Long press on image / link             | action   | long_press            | browser    |        |           |
-| "Pull to refresh"                      | action   | swipe                 | browser    | reload |           |
+| Event                                  | category | method                | object     | value  | extras.    |
+|----------------------------------------|----------|-----------------------|------------|--------|------------|
+| URL entered                            | action   | type_url              | search_bar |        | `options*` |
+| Search entered                         | action   | type_search           | search_bar |        |            |
+| Search hint clicked ("Search for ..")  | action   | select_query          | search_bar |        |            |
+| Link from third-party app              | action   | intent_url            | app        |        |            |
+| Text selection action from app         | action   | text_selection_intent | app        |        |            |
+| Long press on image / link             | action   | long_press            | browser    |        |            |
+| "Pull to refresh"                      | action   | swipe                 | browser    | reload |            |
 
 
 (*) `options` is a JSON map containing:
@@ -186,9 +186,21 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ### Settings
 
-| Event                     | category | method   | object     | value        | extras              |
-|---------------------------|----------|----------|------------|--------------|---------------------|
-| Setting changed           | action   | change   | setting    | <key>        | `{ "to": <value> }` |             
+| Event                          | category | method   | object              | value  | extras              |
+|--------------------------------|----------|----------|---------------------|--------|---------------------|
+| Setting changed                | action   | change   | setting             | <key>  | `{ "to": <value> }` |
+| Autocomplete domain added      | action   | save     | autocomplete_domain |        |                     |
+| Autocomplete domain removed    | action   | remove   | autocomplete_domain |        | `{ "total: 5 }`     |
+| Autocomplete domain reordered  | action   | reorder  | autocomplete_domain |        | `options*`          |
+
+(*) `options` is a JSON map containing:
+
+```JavaScript
+{
+  "from": 5
+  "to":   2
+}
+```
 
 ### Firstrun
 
