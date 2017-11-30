@@ -24,6 +24,8 @@ As part of the event ping the most recent state of the user's setting is sent (d
 | Locale override          | pref_locale                     | **empty string**/`locale-code`(*)
 | Default browser          | pref_default_browser            | true/**false**
 | Stealth mode             | pref_secure                     | **true**/false
+| Autocomplete (Default)   | pref_autocomplete_preinstalled  | true/false
+| Autocomplete (Custom)    | pref_autocomplete_custom        | true/false
 
 (*) An **empty string** value indicates "System Default" locale is selected.
 
