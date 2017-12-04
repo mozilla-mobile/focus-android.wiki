@@ -110,3 +110,25 @@ Like other scriptworker instances, we can use the existing instance. The current
 
 * [pushapkscript](https://github.com/mozilla-releng/pushapkscript)
 * [mozapkpublisher](https://github.com/mozilla-releng/mozapkpublisher)
+
+## Nightly (Alpha) pipeline
+
+We want to build Nightly versions from master. Those Nightly builds should be distributed via the Google Play Alpha channel and replace distributing via buddybuild. Updates via buddybuild require manual download and installation of updates. With Google Play builds can update automatically in the background.
+
+The Alpha channel is not intended to be public like the Beta channel. However it should be open to the L10N teams and interested contributors.
+
+The pipeline for Nightly builds looks like the release sign-off pipeline without the upload and sign-off tasks.
+
+* 📓 Planned: Build (triggered via taskcluster hook)
+* 📓 Planned: Signing
+* 📓 Planned: Upload to Google Play
+* 📓 Planned: Publish on Alpha channel
+
+## Maintenance tasks
+
+### ✅ Active: String import
+
+Every day at 12:00 UTC we run a script that imports the latest translations from the L10N repository and creates a pull request for the import if there are new strings. Eventually this import can be merged automatically. For now we want to review those changes manually to validate that the task is running as intended.
+
+* [Task script](https://github.com/mozilla-mobile/focus-android/blob/master/tools/taskcluster/import_strings_and_create_pull_request.sh)
+* [Hook and task definition](https://tools.taskcluster.net/hooks/project-focus/strings-import)
