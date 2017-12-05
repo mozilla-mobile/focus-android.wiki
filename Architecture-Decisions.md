@@ -18,11 +18,16 @@ Having observers for small chunks of data and a "reactive style" seemed to be a 
 
 LiveData objects from Android's Architecture Components library are used to wrap data that updates asynchronously. UI components that depend on this data can either get the current state or subscribe in order to get updates whenever the data changes.
 
+Reasons:
 
+* The Architecture Components library is written and maintained by the core Android team at Google (-> high quality and visibility)
+* Parts of the library are going to be used by the support libraries. Therefore they will get included into Focus for Android sooner or later anyways.
+* The library is pretty small.
+* The library takes care of the Activity/Fragment lifecycle (Avoids common errors).
 
 ## Consequences
 
-> TODO
+* LiveData was designed to be used with `ViewModel` instances. So far we do not use `ViewModel`s and are also observing LiveData objects from non-UI components. This is not problematic but can cause problems in future versions of the library - although unlikely.
 
 ---
 
