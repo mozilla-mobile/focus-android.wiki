@@ -38,6 +38,7 @@ Taskcluster is a generic task execution framework developed and used by Mozilla 
 
 So far we use taskcluster to:
 * Build, test and run code tools for all master commits and pull requests (including contributor PRs).
+* [Current code tools](https://github.com/mozilla-mobile/focus-android/blob/38f79e25493ab08b8322cd4c059891f37fbf500f/.taskcluster.yml#L39): unit tests, Android Lint, detekt, pmd, checkstyle, findbugs
 * Build (unsigned) release builds whenever a release is created on GitHub
 * Automatically import new translations from the L10N repository.
 
