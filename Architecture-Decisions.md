@@ -12,6 +12,8 @@ This is a collection of records for "architecturally significant" decisions. [Wh
 
 During the refactoring of Focus for Android to support multitasking it became apparent that our callback-based approach wasn't good enough anymore. Previously the current browser state was used to update the UI only. Now with multiple concurrent sessions this state needed to be preserved and restored while the user switched between tabs.
 
+> TODO
+
 ## Decision
 
 > TODO
