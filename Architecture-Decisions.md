@@ -10,7 +10,7 @@ This is a collection of records for "architecturally significant" decisions. [Wh
 
 ## Context
 
-> TODO
+During the refactoring of Focus for Android to support multitasking it became apparent that our callback-based approach wasn't good enough anymore.
 
 ## Decision
 
