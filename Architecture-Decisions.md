@@ -10,6 +10,26 @@ This is a collection of records for "architecturally significant" decisions. [Wh
 
 ## Context
 
+> TODO
+
+## Decision
+
+> TODO
+
+## Consequences
+
+> TODO
+
+---
+
+# Browser engine: GeckoView vs. WebView
+
+* **ADR-2**
+* Status: Accepted
+* Affected app versions: 1.0+
+
+## Context
+
 To render web content Firefox Focus needs to use a "web browser engine". So far all browsers from Mozilla, and Firefox for Android in particular, are using the [Gecko engine](https://en.wikipedia.org/wiki/Gecko_(software)). Android itself ships with a [WebView](https://developer.android.com/guide/webapps/webview.html) component that is (on new Android versions) based on Chromium/Chrome ([https://en.wikipedia.org/wiki/Blink_(web_engine)](Blink engine)).
 
 ## Decision
@@ -25,26 +45,6 @@ In addition to that there will be a build configuration that uses GeckoView. The
 ## Consequences
 
 WebView has a complex API. Nevertheless it doesn't allow us to do heavy low-level customization that we could do if we would own the web browser engine (e.g. GeckoView). It remains to be seen whether this limitation will prevent feature development in a way that forces us to ship a browser engine with Focus for Android.
-
----
-
-# Browser engine: GeckoView vs. WebView
-
-* **ADR-2**
-* Status: Accepted
-* Affected app versions: 1.0+
-
-## Context
-
-> TODO
-
-## Decision
-
-> TODO
-
-## Consequences
-
-> TODO
 
 ---
 
