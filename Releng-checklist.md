@@ -17,7 +17,7 @@ Code freeze for a milestone is the *second Friday of the sprint*, and most of re
 
 
 ## L10N sign-off and final string Import [Wednesday, 1st week of next milestone]
-This step should happen before the string Export (next step) to avoid conflicts with new strings.
+This step should happen **before** the string Export (next step) to avoid conflicts with new strings.
 
 Land these commits into the milestone branch:
 - [ ] Import latest strings from L10N repository
