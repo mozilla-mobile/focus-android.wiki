@@ -159,5 +159,6 @@ Some problems we are facing:
 To investigate:
 * Can we run the emulator with hardware acceleration? Some research seems to indicate that Docker needs to have access to the KVM of the host machine. This might require a special type of taskcluster worker. If this (hardware accelerated emulator inside Docker) can be verified locally then we can ask the taskcluster team to help us with setting that up.
 * Can we stabilize our current set of UI tests with the current setup? The task itself does not need to be fast. Screenshots need to be generated infrequently.
+* Currently we use an API 21 (Android 5.0) emulator in automation. Are our tests more reliable on a newer version? Note that this might require updating the Docker image. By default we only install the API 21 runtime.
 * How should we upload to S3? For builds [beetmover](https://github.com/mozilla-releng/beetmoverscript/) is used. But this will require a ChainOfTrust again. Could we upload from the screenshot task itself? Is this a security risk?
 * What S3 bucket (and URL) should we use? We need a setup similar to archive.mozilla.org. However archive.mozilla.org itself might not be suitable as we only want to save the last state of screenshots somewhere. Cloud services might have an opinion on that. See [bug 1402804](https://bugzilla.mozilla.org/show_bug.cgi?id=1402804) for a related request.
