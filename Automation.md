@@ -78,7 +78,7 @@ Eventually we want to automate the whole release process pipeline in order to ha
 
 Whenever a release is created on GitHub we build releases versions of Focus and Klar on taskcluster.
 
-* [Configuration](https://github.com/mozilla-mobile/focus-android
+* [Configuration](https://github.com/mozilla-mobile/focus-android/blob/master/.taskcluster.yml#L91)
 
 ### 📓 Planned: Signing
 
