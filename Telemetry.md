@@ -245,6 +245,31 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 }
 ```
 
+### SSL Errors
+
+| Event                                      | category | method   | object  | extras  |
+|--------------------------------------------|----------|----------|---------|---------|
+| SSL Error From Page                        | error    | page     | browser |`error`*|
+| SSL Error From Resource                    | error    | resource | browser |`error`* |
+
+(*)`error` is a JSON map containing the primary SSL Error 
+
+```JavaScript
+{
+  "error_code": "SSL_DATE_INVALID"  // Primary SSL Error
+}
+```
+
+| Possible Error Codes |
+|----------------------|
+| SSL_DATE_INVALID     |
+| SSL_EXPIRED          |
+|SSL_IDMISMATCH        |
+|SSL_NOTYETVALID       |
+|SSL_UNTRUSTED         |
+|SSL_INVALID           |
+|Undefined SSL Error   |
+
 ## Limits
 
 * An event ping will contain up to but no more than 500 events
