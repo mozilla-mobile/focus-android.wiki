@@ -14,7 +14,7 @@ As part of the event ping the most recent state of the user's setting is sent (d
 
 | Setting                  | Key                             | Value
 |--------------------------|---------------------------------|----------------------
-| Default search engine    | pref_search_engine              | **<bundled-engine>**/`custom`(*)
+| Default search engine    | pref_search_engine              | **bundled engine name**/`custom`(*)
 | Block ad trackers        | pref_privacy_block_ads          | **true**/false
 | Block analytics trackers | pref_privacy_block_analytics    | **true**/false
 | Block social trackers    | pref_privacy_block_social       | **true**/false
@@ -28,6 +28,7 @@ As part of the event ping the most recent state of the user's setting is sent (d
 | Autocomplete (Custom)    | pref_autocomplete_custom        | true/false
 
 (*) If the default is one of the bundled engines, the name of the engine. Otherwise, just `custom`.
+
 (*) An **empty string** value indicates "System Default" locale is selected.
 
 ## Events
