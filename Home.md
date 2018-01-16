@@ -18,7 +18,7 @@ https://www.mozilla.org/firefox/focus/
 ## Contribute
 
 * [Contributing (Writing code, translating the app, testing the app)](https://github.com/mozilla-mobile/focus-android/wiki/Contributing)
-* [List of good first bugs for new contributors](https://github.com/mozilla-mobile/focus-android/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+bug%22)
+* [List of good first issues for new contributors](https://github.com/mozilla-mobile/focus-android/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
 * [Mozilla Community Participation Guidelines](https://www.mozilla.org/en-US/about/governance/policies/participation/)
 
 ## Communication
