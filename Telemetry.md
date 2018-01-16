@@ -47,7 +47,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Event                                  | category | method                | object     | value  | extras.    |
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
 | URL entered                            | action   | type_url              | search_bar |        | `options*` |
-| Search entered                         | action   | type_search           | search_bar |        |            |
+| Search entered                         | action   | type_query            | search_bar |        |            |
 | Search hint clicked ("Search for ..")  | action   | select_query          | search_bar |        |            |
 | Link from third-party app              | action   | intent_url            | app        |        |            |
 | Text selection action from app         | action   | text_selection_intent | app        |        |            |
