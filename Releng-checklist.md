@@ -59,4 +59,10 @@ Land these commits into the milestone branch:
 - [ ] Check whether there are new crashes that need to be filed.
 - [ ] Tag the last and released RC version additionally with the tag of the release (v1.0-RC2 -> v1.0)
 - [ ] Upload signed APKs to the [release page](https://github.com/mozilla-mobile/focus-android/releases)
-- [ ] Upload the APK to http://archive.mozilla.org/pub/android/focus/ (S3 bucket) into a folder named like a release (e.g. /android/focus/2.2) and replace the APKs in /android/focus/latest/. Builds from the "latest" folder are linked from the mozilla.org website.
+- [ ] Upload the APK to http://archive.mozilla.org/pub/android/focus/ (S3 bucket) into a folder named like a release (e.g. /android/focus/2.2). Builds from the "latest" folder are linked from the mozilla.org website.
+  
+```
+aws configure
+aws s3 cp <klar-or-focus-apk-path> s3://net-mozaws-prod-delivery-archive/pub/android/<new-version>/
+```
+Also replace the APKs in /android/focus/latest/. Builds from the "latest" folder are linked from the mozilla.org website.
