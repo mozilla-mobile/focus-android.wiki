@@ -129,6 +129,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Open default app for URL                    | action   | open     | menu            | default      |          |
 | Open Firefox                                | action   | open     | menu            | firefox      |          |
 | Open with ... (Show app chooser)            | action   | open     | menu            | selection    |          |
+| Open full browser from custom tab           | action   | click    | menu            | full_browser |          |
 | "Download Firefox" clicked (in app chooser) | action   | install  | app             | firefox      |          |
 | "What's new"                                | action   | click    | menu            | whats_new    | `state`* |
 | Reload current page                         | action   | click    | menu            | reload       |          |
