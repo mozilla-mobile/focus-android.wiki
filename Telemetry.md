@@ -158,6 +158,12 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
   "total": "5"     // Total number of open tabs
 }
 ```
+### Average Page Load Time
+
+
+| Event                    | category | method     | object | extras|
+|-----------------|----------|--------------|---------| ----- |
+| Average Page Load Time For Foreground Session | action   | foreground  | browser   | { "average": 3858 } |
 
 ### Downloads
 
