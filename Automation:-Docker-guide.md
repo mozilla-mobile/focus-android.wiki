@@ -1,6 +1,41 @@
-TaskCluster uses Docker when running our tasks, such as compilation and unit tests.
+TaskCluster runs our automation tasks, such as compilation and unit tests, in a [Docker container](https://en.wikipedia.org/wiki/Docker_(software)). We are maintaining our own Docker image ([focus-android](https://hub.docker.com/r/mozillamobile/focus-android/)) which contains all tools (e.g. Android SDK, Python runtime, ..) needed to run our tasks. This image is build from the [Dockerfile](https://github.com/mozilla-mobile/focus-android/blob/master/tools/docker/Dockerfile) located in our repository. Taskcluster downloads this image from [Docker Hub](https://hub.docker.com/) whenever it needs to run one of our tasks.
 
-If you receive an error on TaskCluster that you can't reproduce locally, you may need to use Docker to reproduce the TaskCluster build environment.
+If you want to build or use an image locally then you need to install the Community Edition of Docker on your machine:
+https://www.docker.com/community-edition
+
+# Updating the Docker image
+
+If our toolchain changes or if we require new tools for running tasks then it might be needed to update the image taskcluster uses.
+
+1. Install Docker Community Edition on your machine
+
+2. Modify [Dockerfile](https://github.com/mozilla-mobile/focus-android/blob/master/tools/docker/Dockerfile). See [Dockerfile reference](https://docs.docker.com/engine/reference/builder/) for a list of commands that can be used to build an image.
+
+3. Build the Dockerfile locally and tag it _mozillamobile/focus-android_:
+
+```bash
+docker build -t mozillamobile/focus-android .
+```
+
+4. Run the image locally and test that everything is working as you intended to:
+
+```bash
+docker run -it mozillamobile/focus-android /bin/bash
+```
+
+5. Commit Dockerfile and open a PR for it.
+
+6. Push the image to Docker Hub so that taskcluster can find it:
+
+```bash
+docker push mozillamobile/focus-android.
+```
+
+Running this command requires that you have an account and are added to the "mozillamobile" organization. Ask :sebastian if you need to be added.
+
+# Debugging errors
+
+If you receive an error on TaskCluster that you can't reproduce locally, you may need to use Docker locally to reproduce the TaskCluster build environment.
 
 tldr version to use docker:
 ```sh
@@ -17,29 +52,35 @@ docker run -it mozillamobile/focus-android /bin/bash
 # This is an ubuntu image. Use "apt-get" to install whatever helps you (e.g. vim)
 ```
 
-Here's an additional cheat sheet provided by pocmo:
+# Cheat sheet
+
+A list of docker commands that can be helpful:
+
 ```sh
-# See all local images
+# See all locally available images
 docker images
 
-# Start bash in image
+# Run and image and execute bash in it:
 docker run -it <image> /bin/bash
 
 # Show all containers
 docker ps -a
 
-# Join container
-docker attach <container>
+# Start a stopped/exited container
+docker start <containerId>
 
-# Copy file form container to host
+# Join (running) container
+docker attach <containerId>
+
+# Copy file from container to host
 docker cp <containerId>:/file/path/within/container /host/path/target
 
 # Build image from Dockerfile with tag
-docker build -t foo/bar .
+docker build -t <tag> .
 
 # Push image to Docker hub
-docker push foo/bar
+docker push <tag>
 
 # Pull image from Docker hub
-docker pull foo/bar
+docker pull <tag>
 ```
