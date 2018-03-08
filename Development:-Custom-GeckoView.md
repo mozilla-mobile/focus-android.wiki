@@ -1,5 +1,3 @@
-Development: Custom GeckoView
-
 If you are an engineer working on Gecko(View) then you might be interested in building Focus/Klar with your own build of GeckoView. 
 
 For this you will need to:
