@@ -22,7 +22,7 @@ ac_add_options --with-android-sdk="<path-to-android-SDK>"
 ac_add_options --with-android-ndk="<path-to-android-NDK>"
 ```
 
-## Package GeckoView
+## Package GeckoView AAR
 
 After setting up your build system you should be able to build and package Firefox for Android:
 
