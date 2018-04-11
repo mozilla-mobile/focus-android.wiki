@@ -68,7 +68,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ### Custom Tabs
 
-| Event                     | category | method            | object               | value      | extras     |
+| Event                     | category | method            | object               | value      | extra      |
 |---------------------------|----------|-------------------|----------------------|------------|------------|
 | Custom tab opened         | action   | intent_custom_tab | app                  |            | `options`* |
 | "Close" button clicked    | action   | click             | custom_tab_close_bu  |            | `tabs`*    |
