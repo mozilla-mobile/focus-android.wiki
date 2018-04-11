@@ -1,7 +1,7 @@
 See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/Android/Train_Schedule)
 
 ## Overview ##
-Code freeze for a milestone is the *second Friday of the sprint*, and most of releng (except the first step) happens between *Monday and and Thursday (of the next milestone)*, with the *Beta release Thursday*. Beta should be promoted to Release on the release date. String freeze is the *first Wednesday* of the 
+Code freeze for a milestone is the *second Friday of the sprint*, and most of releng (except the first step) happens between *Monday and and Thursday (of the next milestone)*, with the *Beta release Thursday*. Beta should be promoted to Release on the release date. String freeze is the *first Thursday* of the sprint, but can be pushed to the *second Wednesday* of the sprint if cleared with Delphine/L10N.
 
 ## Sprint start [1st week of milestone]
 
@@ -12,7 +12,7 @@ Code freeze for a milestone is the *second Friday of the sprint*, and most of re
 - [ ] Make sure all issues with label "strings needed" have strings assigned and the label updated to "strings approved"
 - [ ] Pre-land all strings for features that have not been implemented yet
 - [ ] Export strings and open PR in the L10N repository
-- [ ] If there are strings that haven't been pre-landed, then make sure an export happens ASAP and contact Delphine when that PR is open (no later than second Wednesday of sprint)
+- [ ] If there are strings that haven't been pre-landed, land them **no later** than *second Wednesday* of the sprint and give a heads up to Delphine
 
 ## Feature complete [Monday, 1st week of next milestone]
 
