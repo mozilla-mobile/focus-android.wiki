@@ -8,7 +8,7 @@ Code freeze for a milestone is the *second Friday of the sprint*, and most of re
 - [ ] Update versionName in build.gradle for the next milestone (preliminary version number)
 
 ## String freeze and string Export [Thursday, 1st week of milestone]
-- [ ] Make sure the "Final string Import" from the previous release has already happened. (Check with the RM from the last release if it was not been checked off) This is to prevent string changes (mainly changes or deletions) from the this release from getting translated and included in the string import for the previous release (where the features don't exist, and the linter will fail).
+- [ ] Make sure the "Final string Import" from the previous release has already happened. (Check with the RM from the last release if it was not been checked off) This is to prevent string changes (mainly changes or deletions) from the this release from getting translated and included in the string import for the previous release (where the feature set is different, and the linter will fail).
 - [ ] Make sure all issues with label "strings needed" have strings assigned and the label updated to "strings approved"
 - [ ] Pre-land all strings for features that have not been implemented yet
 - [ ] Export strings and open PR in the L10N repository
