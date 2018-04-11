@@ -1,11 +1,18 @@
 See [Focus for Android Train Schedule](https://wiki.mozilla.org/Mobile/Focus/Android/Train_Schedule)
 
 ## Overview ##
-Code freeze for a milestone is the *second Friday of the sprint*, and most of releng (except the first step) happens between *Monday and and Thursday (of the next milestone)*, with the *Beta release Thursday*. Beta should be promoted to Release on the release date.
+Code freeze for a milestone is the *second Friday of the sprint*, and most of releng (except the first step) happens between *Monday and and Thursday (of the next milestone)*, with the *Beta release Thursday*. Beta should be promoted to Release on the release date. String freeze is the *first Wednesday* of the 
 
 ## Sprint start [1st week of milestone]
 
 - [ ] Update versionName in build.gradle for the next milestone (preliminary version number)
+
+## String freeze and string Export [Thursday, 1st week of milestone]
+- [ ] Make sure the "Final string Import" from the previous release has already happened. (Check with the RM from the last release if it has not been checked off)
+- [ ] Make sure all issues with label "strings needed" have strings assigned and the label updated to "strings approved"
+- [ ] Pre-land all strings for features that have not been implemented yet
+- [ ] Export strings and open PR in the L10N repository
+- [ ] If there are strings that haven't been pre-landed, then make sure an export happens ASAP and contact Delphine when that PR is open (no later than second Wednesday of sprint)
 
 ## Feature complete [Monday, 1st week of next milestone]
 
@@ -15,21 +22,8 @@ Code freeze for a milestone is the *second Friday of the sprint*, and most of re
 - [ ] Go through the list of bugs closed during this sprint and make sure all they're all added to the correct milestone.
 - [ ] Add either `ReadyForQA` or `QANotNeeded` flags on each of the bugs in the current milestone.
 
-
-## L10N sign-off and final string Import for CURRENT milestone release [Wednesday, 1st week of next milestone]
-This step should happen **before** the string Export (next step) to avoid conflicts with new strings.
-
-Land these commits into the milestone branch:
-- [ ] Import latest strings from L10N repository
-- [ ] Add any additional locales that l10n says have reached their threshold for shipping. See [localization instructions](https://github.com/mozilla-mobile/focus-android/wiki/Localization). If l10n has said that locales should be removed from shipping, remove those locales. Otherwise, release should include all currently-shipping locales.
-- [ ] Cherry pick the commits above into the master branch
-
-## String freeze and string Export for NEXT milestone release [Wednesday, 1st week of next milestone], throughout
-
-- [ ] Make sure all issues with label "strings needed" have strings assigned and the label updated to "strings approved"
-- [ ] Pre-land all strings for features that have not been implemented yet
-- [ ] Export strings and open PR in the L10N repository
-- [ ] If there are strings that haven't been pre-landed, then make sure an export happens ASAP and contact Delphine when that PR is open
+## Final string Import [Wednesday, 1st week of next milestone]
+- [ ] Cherry pick any new string import commits from `master` into the release branch
 
 ## Beta Submission [Thursday, 1st week of next milestone]
 
