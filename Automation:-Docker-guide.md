@@ -31,7 +31,7 @@ docker run -it mozillamobile/focus-android /bin/bash
 docker push mozillamobile/focus-android.
 ```
 
-Running this command requires that you have an account and are added to the "mozillamobile" organization. Ask :sebastian if you need to be added.
+Running this command requires that you have an account, are added to the "mozillamobile" organization, and have logged in via the command line: `docker login`. Ask :sebastian if you need to be added.
 
 # Debugging errors
 
