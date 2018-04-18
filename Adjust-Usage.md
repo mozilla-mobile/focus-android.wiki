@@ -20,4 +20,45 @@ The message is documented below in more detail of what is sent in each HTTP requ
 
 #### Request
 
+```
+bundle_id:               org.mozilla.focus
+tracking_enabled:        0
+language:                en
+country:                 CA
+app_version:             4.2
+device_name:             Pixel 2
+app_version_short:       2.0
+needs_response_details:  0
+attribution_deeplink:    1
+session_count:           1
+os_name:                 android
+event_buffering_enabled: 0
+idfv:                    8D452BFB-0692-4E8C-9DE0-7578486A872E
+hardware_name:           J127AP
+app_token:               xxxxxxxxxxxx
+os_version:              10.1
+environment:             production
+created_at:              2016-11-10T20:34:39.720Z-0500
+device_type:             phone
+idfa:                    00000000-0000-0000-0000-000000000000
+sent_at:                 2016-11-10T20:34:39.787Z-0500
+```
+
+These parameters (including ones not exposed to Mozilla) are documented at [https://partners.adjust.com/placeholders/](https://partners.adjust.com/placeholders/)
+
 #### Response
+
+If the application was successfully attributed to a specific campaign, details for that campaign are sent back as a JSON response:
+
+```
+{ "app_token": "xxxxxxxxxxxx",
+  "adid": "00000000000000000000",
+  "attribution" { "tracker_token": "xxxxxx",
+                  "tracker_name": "Network::CAMPAIGN::ADGROUP::CREATIVE",
+                  "network": "Network",
+                  "campaign":"CAMPAIGN",
+                  "adgroup":"ADGROUP",
+                  "creative":"CREATIVE" } }
+```
+
+The application has no use for this information and ignores it.
