@@ -11,8 +11,8 @@ Thank you for taking the time to contribute to 🔥 🦊 Focus/Klar! 🎉 👍
 
 ## Writing code
 
-* Start by looking for issues marked with the [good first bug label](https://github.com/mozilla-mobile/focus-android/labels/good%20first%20bug)
-* You can find more challenging issues marked with the [help wanted label](https://github.com/mozilla-mobile/focus-android/labels/help%20wanted)
+* Start by looking for issues marked with the [`good first issue` label](https://github.com/mozilla-mobile/focus-android/labels/good%20first%issue)
+* You can find more challenging issues marked with the [`help wanted` label](https://github.com/mozilla-mobile/focus-android/labels/help%20wanted)
 * Join the #focus channel on [irc.mozilla.org](https://wiki.mozilla.org/IRC) and get in contact with us. We're available Monday-Friday, during GMT and PST working hours.
 * Comment on the issue if you would like to work on it.
 * If you want to work on a new feature then always file an issue first so that all teams (product, ux, engineering) can comment on it and so that it can be assigned to a milestone. **Pull requests for unsolicited features are unlikely to get merged.**
