@@ -88,15 +88,18 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 ### Context Menu
 
-| Event                                    | category | method      | object               | value        |
-|------------------------------------------|----------|-------------|----------------------|--------------|
-| Context menu dismissed without selection | action   | cancel      | browser_contextmenu  |              |
-| Share Link menu item selected            | action   | share       | browser_contextmenu  | link         |
-| Copy link menu item selected             | action   | copy        | browser_contextmenu  | link         |
-| Share Image menu item selected           | action   | share       | browser_contextmenu  | image        |
-| Copy Image menu item selected            | action   | copy        | browser_contextmenu  | image        |
-| Save Image menu item selected            | action   | save        | browser_contextmenu  | image        |
-| Open link in new tab                     | action   | open        | browser_contextmenu  | tab          |
+| Event                                  | category | method | object              | value      |
+|----------------------------------------|----------|--------|---------------------|------------|
+| Link context menu dismissed            | action   | cancel | browser_contextmenu | link       |
+| Share Link menu item selected          | action   | share  | browser_contextmenu | link       |
+| Copy link menu item selected           | action   | copy   | browser_contextmenu | link       |
+| Image context menu dismissed           | action   | cancel | browser_contextmenu | image      |
+| Share Image menu item selected         | action   | share  | browser_contextmenu | image      |
+| Copy Image menu item selected          | action   | copy   | browser_contextmenu | image      |
+| Save Image menu item selected          | action   | save   | browser_contextmenu | image      |
+| Image with Link context menu dismissed | action   | cancel | browser_contextmenu | image+link |
+| Open link in new tab                   | action   | open   | browser_contextmenu | tab        |
+
 
 ### Erasing session
 
