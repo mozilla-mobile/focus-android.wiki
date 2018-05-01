@@ -33,9 +33,7 @@ Code freeze for a milestone is the *second Friday of the sprint*, and most of re
 
     This Taskcluster task will build, sign, and push the release builds to the Alpha channel of the Play Store.
 
-- [ ] Determine the version code for this build - this can be found in the Taskcluster task: "Build Task" > Run Artifacts > any log, and ctrl-f for `versionCode`
-
-- [ ] Ping Release Management (sylvestre, or ritu) and ask them to promote the version from the previous step from Alpha to Beta [TBD, figure out with RelMan if it should be a ping, email, or bug]
+- [ ] Once the task is green, ping Release Management (sylvestre, or ritu) and ask them to promote the version in Alpha to Beta [TBD, figure out with RelMan if it should be a ping, email, or bug]
 - [ ] Upload the APK to the [releases page](https://github.com/mozilla-mobile/focus-android/releases).
 - [ ] Upload the APK to archive.mozilla.org into a folder with the name of the version (e.g. /android/focus/2.2-RC1) (S3 bucket)
 
