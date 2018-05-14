@@ -136,6 +136,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | "Download Firefox" clicked (in app chooser) | action   | install  | app             | firefox      |          |
 | "What's new"                                | action   | click    | menu            | whats_new    | `state`* |
 | Reload current page                         | action   | click    | menu            | reload       |          |
+| Report site issue                           | action   | click    | menu            | report_issue |          |
 
 (*) `state` is a JSON map containing information about whether the menu item was highlighted:
 
