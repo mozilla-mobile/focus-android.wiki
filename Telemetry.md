@@ -12,24 +12,26 @@ In addition to the core ping an event ping for UI telemetry is generated and sen
 
 As part of the event ping the most recent state of the user's setting is sent (default values in **bold**):
 
-| Setting                  | Key                             | Value
+| Setting                  | Key                             | Value(*)
 |--------------------------|---------------------------------|----------------------
-| Default search engine    | pref_search_engine              | **bundled engine name**/`custom`(*)
+| Default search engine    | pref_search_engine              | **bundled engine name**/`custom`(**)
 | Block ad trackers        | pref_privacy_block_ads          | **true**/false
 | Block analytics trackers | pref_privacy_block_analytics    | **true**/false
 | Block social trackers    | pref_privacy_block_social       | **true**/false
 | Block content trackers   | pref_privacy_block_other        | true/**false**
 | Block web fonts          | pref_performance_block_webfonts | true/**false**
 | Block images             | pref_performance_block_images   | true/**false**
-| Locale override          | pref_locale                     | **empty string**/`locale-code`(*)
+| Locale override          | pref_locale                     | **empty string**/`locale-code`(***)
 | Default browser          | pref_default_browser            | true/**false**
 | Stealth mode             | pref_secure                     | **true**/false
 | Autocomplete (Default)   | pref_autocomplete_preinstalled  | true/false
 | Autocomplete (Custom)    | pref_autocomplete_custom        | true/false
 
-(*) If the default is one of the bundled engines, the name of the engine. Otherwise, just `custom`.
+(*) All values are sent as `String`'s.
 
-(*) An **empty string** value indicates "System Default" locale is selected.
+(**) If the default is one of the bundled engines, the name of the engine. Otherwise, just `custom`.
+
+(***) An **empty string** value indicates "System Default" locale is selected.
 
 ## Events
 
