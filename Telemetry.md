@@ -27,7 +27,7 @@ As part of the event ping the most recent state of the user's setting is sent (d
 | Autocomplete (Default)   | pref_autocomplete_preinstalled  | true/false
 | Autocomplete (Custom)    | pref_autocomplete_custom        | true/false
 
-(*) All values are sent as `String`'s.
+(*) All values are sent as a `String`.
 
 (**) If the default is one of the bundled engines, the name of the engine. Otherwise, just `custom`.
 
