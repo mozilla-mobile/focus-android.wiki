@@ -139,6 +139,8 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | "What's new"                                | action   | click    | menu            | whats_new    | `state`* |
 | Reload current page                         | action   | click    | menu            | reload       |          |
 | Report site issue                           | action   | click    | menu            | report_issue |          |
+| Find in Page                                | action   | click    | menu            | find_in_page |          |
+| Request desktop site                        | action   | click    | request_desktop_check| true/false |          |
 
 (*) `state` is a JSON map containing information about whether the menu item was highlighted:
 
@@ -205,7 +207,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Event                          | category | method   | object                  | value | extras               |
 |--------------------------------|----------|----------|-------------------------|-------|--------------------------
 | Setting changed                | action   | change   | setting                 | <key> | `{ "to": <value> }`  
-| Autocomplete domain added      | action   | save     | autocomplete_domain     |       |                      
+| Autocomplete domain added      | action   | save     | autocomplete_domain     |       | `{ "source": <value> }`                     
 | Autocomplete domain removed    | action   | remove   | autocomplete_domain     |       | `{ "total": 5 }`     
 | Autocomplete domain reordered  | action   | reorder  | autocomplete_domain     |       | `options*`           
 | Default search engine clicked  | action   | open     | search_engine_setting   |       |                      
