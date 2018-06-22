@@ -21,7 +21,7 @@ _**Note**: All Nightly builds are using [GeckoView](https://wiki.mozilla.org/Mob
 ## How to sign up for Nightly
 
 1. Join the Nightly Google Group with the **same Google account** you use on your device to download apps from Google Play:
-https://groups.google.com/forum/#!groupsettings/focus-klar-nightly
+https://groups.google.com/forum/#!forum/focus-klar-nightly
 
 2. After you have joined the group opt-in to receive Nightly builds, again with the **same Google account**:
 * Focus: https://play.google.com/apps/testing/org.mozilla.focus
