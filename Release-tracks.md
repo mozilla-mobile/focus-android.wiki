@@ -1,4 +1,4 @@
-We have three public release tracks of Focus/Klar:
+We have three public release tracks for Focus/Klar:
 
 * **Production**: That's the version everyone sees on Google Play. We rollout releases gradually in stages.
 
