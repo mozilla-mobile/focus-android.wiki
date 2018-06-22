@@ -6,6 +6,8 @@ We have three public release tracks of Focus/Klar:
 
 * **Nightly**: We publish automated builds on this track every 24 hours. Those builds reflect the latest state of the repository (master). This track allows users to experience the newest Firefox Focus/Klar innovations in an unstable environment and provide feedback on features and performance to help determine what makes the final release. Nightly builds can be unstable and contain incomplete or defect features.
 
+**Note**: You can only be subscribed to *one* track with a single Google account.
+
 # Nightly
 
 ![](https://raw.githubusercontent.com/mozilla-mobile/focus-android/master/app/src/debug/res/mipmap-xxxhdpi/ic_launcher.png)
@@ -22,7 +24,8 @@ _**Note**: All Nightly builds are using [GeckoView](https://wiki.mozilla.org/Mob
 https://groups.google.com/forum/#!groupsettings/focus-klar-nightly
 
 2. After you have joined the group opt-in to receive Nightly builds, again with the **same Google account**:
-LINK TBD
+* Focus: https://play.google.com/apps/testing/org.mozilla.focus
+* Klar: https://play.google.com/apps/testing/org.mozilla.klar
 
 3. Go to Google Play and search for Firefox Focus or Firefox Klar (Germany, Austria, Switzerland). Install (or update) the app. It can take a while (after opting in) until the first Nightly build appears.
 
