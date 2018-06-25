@@ -29,6 +29,8 @@ https://groups.google.com/forum/#!forum/focus-klar-nightly
 
 3. Go to Google Play and search for Firefox Focus or Firefox Klar (Germany, Austria, Switzerland). Install (or update) the app. It can take a while (after opting in) until the first Nightly build appears.
 
+**Note**: Google Play will say "You are a **Beta tester**" even if you are subscribed to the Nightly channel.
+
 # Beta
 
 * Updates 1 week before releases (~1-4 updates for a release)
