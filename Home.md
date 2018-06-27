@@ -4,6 +4,8 @@
 
 https://www.mozilla.org/firefox/focus/
 
+*Don't see what you're looking for? Check out our shared docs: https://github.com/mozilla-mobile/shared-docs.*
+
 ## User support
 
 * Support articles: https://support.mozilla.org/en-US/products/focus-firefox/firefox-focus-android
