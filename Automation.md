@@ -1,5 +1,7 @@
 # Continuous integration systems
 
+*Looking for the Docker Guide? See [our shared-docs](https://github.com/mozilla-mobile/shared-docs/blob/master/docker_guide.md).*
+
 ## Buddybuild
 
 Buddybuild was the first CI system we used. It allowed us to build, test and distribute the app. In addition to that we were able to collect crash reports and feedback from our release audience. Most things are configured on the buddybuild website; except for the prebuild and postbuild scripts that live in the repository.
