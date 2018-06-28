@@ -16,6 +16,7 @@
 **Ready in/for Backlog**
 - Issue is in Backlog milestone
 - Issue includes enough information (follows template) that allows team members to estimate, understand the scope, user benefit, the what, and acceptance criteria
+- Request for probes/KPIs reviewed and approved by product and data analyst
 - Once estimated, it's ready to be moved into a sprint
 
 **Ready for UX**
@@ -35,7 +36,7 @@
 **Ready for Review**
 - During sprints: Once PR is closed, the next day Nightly should have the changes and stakeholders can verify
 - During sprint review: everyone can review, comment 
-- Once stakeholders are happy with result, PM assign "ready for QA" label
+- Once stakeholders(Marketing, PM) are happy with result, PM assigns "ready for QA" label
 
 **Ready for QA**
 - QA to watch for issues with "ready for QA" label AND in current sprint or major milestone
