@@ -1,6 +1,6 @@
 # High-Level Steps
 
-| **Issue opened**| ➡️ |**Triaged**| ➡️ |**Ready in/for Backlog**| ➡️ | **Ready for UX** | ➡️ | **Ready for Eng**| ➡️ |**Eng done**| ➡️ |**Stakeholder review**| ➡️ |**Ready for QA**| ➡️ |**Done**
+| Issue opened| ➡️ |Triaged| ➡️ |Ready in/for Backlog| ➡️ | Ready for UX | ➡️ | Ready for Eng| ➡️ |Eng done| ➡️ |Stakeholder review| ➡️ |Ready for QA| ➡️ |Done
 |------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------
 
 # Details
