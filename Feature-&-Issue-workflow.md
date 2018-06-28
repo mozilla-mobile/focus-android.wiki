@@ -32,7 +32,7 @@
 - PR is closed but not issue
 - Issue will be assigned by eng to product manager (PM assigns it to other stakeholders where appropriate )
 
-**Ready for review**
+**Ready for Review**
 - During sprints: Once PR is closed, the next day Nightly should have the changes and stakeholders can verify
 - During sprint review: everyone can review, comment 
 - Once stakeholders are happy with result, PM assign "ready for QA" label
