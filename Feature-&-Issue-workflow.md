@@ -22,6 +22,7 @@
 - When UX picks up issue, assigns themselves to the issue
 - UX to provide mocks, attach to Github issue
 - Once UX is done, ready for eng, UX resource to unassign themselves, and use  "ready for eng breakdown" label
+- Can be skipped if no UX is needed
 
 **Ready for Eng**
 - Eng should only pick up issues that are ready for Eng and assigned to a sprint/milestone (not Backlog)
@@ -34,7 +35,7 @@
 **Ready for review**
 - During sprints: Once PR is closed, the next day Nightly should have the changes and stakeholders can verify
 - During sprint review: everyone can review, comment 
-- Once stakeholders are happy with result, PM assign "ready for QA" label and 
+- Once stakeholders are happy with result, PM assign "ready for QA" label
 
 **Ready for QA**
 - QA to watch for issues with "ready for QA" label AND in current sprint or major milestone
