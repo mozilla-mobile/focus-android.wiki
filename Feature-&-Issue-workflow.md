@@ -1,12 +1,25 @@
-[Example Board](https://github.com/mozilla-mobile/focus-android/projects/5)
+# High-Level Steps
 
-**Open Issue**
-- Issue is created by anybody
-- Is triaged, prioritized and has a milestone assigned
+| **Issue opened**| ➡️ |**Triaged**| ➡️ |**Ready in/for Backlog**| ➡️ | **Ready for UX** | ➡️ | **Ready for Eng**| ➡️ |**Eng done**| ➡️ |**Stakeholder review**| ➡️ |**Ready for QA**| ➡️ |**Done**
+|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------|------
+
+# Details
+
+**Issue opened**
+- Issue is created (by anybody)
+- Ready for triage, where the issue gets either closed, commented on, left in triage for more info, assigned labels, and milestones
+
+**Triaged**
+- Is triaged, which means issue has a P label, has a milestone assigned (can be backlog)
+- Issue if possible can already get estimation, T-shirt size
+
+**Ready in/for Backlog**
+- Issue is in Backlog milestone
 - Issue includes enough information (follows template) that allows team members to estimate, understand the scope, user benefit, the what, and acceptance criteria
+- Once estimated, it's ready to be moved into a sprint
 
 **Ready for UX**
-- When UX picks up issue, assign themselves to the issue
+- When UX picks up issue, assigns themselves to the issue
 - UX to provide mocks, attach to Github issue
 - Once UX is done, ready for eng, UX resource to unassign themselves, and use  "ready for eng breakdown" label
 
