@@ -31,7 +31,8 @@
 **Eng done**
 - Issue is eng done only if PR was submitted AND PR was reviewed
 - PR is closed but not issue
-- Issue will be assigned by eng to product manager (PM assigns it to other stakeholders where appropriate )
+- Issue will be assigned by eng to product manager (PM assigns it to other stakeholders where appropriate)
+- Strings exported
 
 **Ready for Review**
 - During sprints: Once PR is closed, the next day Nightly should have the changes and stakeholders can verify
