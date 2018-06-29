@@ -27,6 +27,7 @@
 
 **Ready for Eng**
 - Eng should only pick up issues that are ready for Eng and assigned to a sprint/milestone (not Backlog)
+- Copy/content strategist has provided strings
 
 **Eng done**
 - Issue is eng done only if PR was submitted AND PR was reviewed
