@@ -140,7 +140,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Reload current page                         | action   | click    | menu            | reload       |          |
 | Report site issue                           | action   | click    | menu            | report_issue |          |
 | Find in Page                                | action   | click    | menu            | find_in_page |          |
-| Request desktop site                        | action   | click    | request_desktop_check| true/false |          |
+| Request desktop site                        | action   | click    | desktop_request_check| true/false |          |
 
 (*) `state` is a JSON map containing information about whether the menu item was highlighted:
 
