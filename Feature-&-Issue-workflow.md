@@ -44,6 +44,8 @@
 - QA to watch for issues with "ready for QA" label AND in current sprint or major milestone
 - QA to assign the ticket they are currently working on to themselves
 - Once QA verified and completed issue, un-assign themselves from issue
+- Outline and record test steps in TestRail
+- Identify new test(s) for automation and create github issue with "automation" label
 - Closes issue
 
 **Done**
