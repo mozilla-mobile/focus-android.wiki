@@ -31,6 +31,13 @@ https://groups.google.com/forum/#!forum/focus-klar-nightly
 
 **Note**: Google Play will say "You are a **Beta tester**" even if you are subscribed to the Nightly channel.
 
+## Manual downloads
+
+The latest Nightly builds can be downloaded manually from:
+http://bit.ly/focus-nightly-builds
+
+Note that manually downloaded builds **do not update automatically**.
+
 # Beta
 
 * Updates 1 week before releases (~1-4 updates for a release)
@@ -60,3 +67,10 @@ Focus and Klar use [Google Play's beta program](https://support.google.com/googl
 * The beta builds will *replace* your "normal" Focus/Klar build.
 
 * You can leave the beta program at any time on the app page in Google Play. You will be updated to a regular build again once the official release version is "newer" than the last beta build you have currently installed.
+
+## Manual downloads
+
+The latest Beta/Release builds can be downloaded manually from:
+http://bit.ly/focus-release-builds
+
+Note that manually downloaded builds **do not update automatically**.
