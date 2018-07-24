@@ -166,12 +166,17 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
   "total": "5"     // Total number of open tabs
 }
 ```
-### Average Page Load Time
+### Page Load Time Histogram
 
 
 | Event                    | category | method     | object | extras|
 |-----------------|----------|--------------|---------| ----- |
-| Average Page Load Time For Foreground Session | action   | foreground  | browser   | { "average": 3858 } |
+| Histogram for Page Load Times for Foreground Session | action   | foreground  | browser   | `histogram`*|
+
+(*) `histogram` is a JSON object containing 200 buckets of 100 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in each bucket:
+```
+{”0":0,“100”:3,“200":1}
+```
 
 ### Downloads
 
