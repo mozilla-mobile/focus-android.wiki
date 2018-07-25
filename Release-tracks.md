@@ -10,7 +10,7 @@ We have three public release tracks for Focus/Klar:
 
 # Nightly
 
-![](https://raw.githubusercontent.com/mozilla-mobile/focus-android/master/app/src/debug/res/mipmap-xxxhdpi/ic_launcher.png)
+![](https://raw.githubusercontent.com/mozilla-mobile/focus-android/master/app/src/nightly/res/mipmap-xxxhdpi/ic_launcher.png)
 
 * Updates every 24 hours.
 * Latest development state
@@ -44,7 +44,7 @@ Note that manually downloaded builds **do not update automatically**.
 * Release candidates for final testing before release on the production track
 * Stable builds with no known release blockers
 
-![](http://i.imgur.com/ItIoIAY.png)
+![](https://raw.githubusercontent.com/mozilla-mobile/focus-android/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png)
 
 Focus and Klar use [Google Play's beta program](https://support.google.com/googleplay/answer/7003180?hl=en) to publish beta builds to interested testers. The beta channel is open to the public. Usually beta builds are released on "submission day" - roughly one week before the actual release. See [release schedule](https://support.google.com/googleplay/answer/7003180?hl=en).
 
