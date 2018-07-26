@@ -171,11 +171,14 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 | Event                    | category | method     | object | extras|
 |-----------------|----------|--------------|---------| ----- |
-| Histogram for Page Load Times for Foreground Session | action   | foreground  | browser   | `histogram`*|
+| Histogram for Page Load Times for Foreground Session | histogram   | foreground  | browser   | histogram*|
 
-(*) `histogram` is a JSON object containing 200 buckets of 100 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in each bucket:
+(*) There are 200 extras attached to this event, each a bucket of 100 ms each, with the key as the minimum value in the bucket and the value as the corresponding number of events in the bucket. Anything over 20,000 is put in the last bucket. For example:
 ```
-{”0":0,“100”:3,“200":1}
+{”0":"2"}
+{“100”:"3"}
+...
+{"19900", "4"}
 ```
 
 ### Downloads
