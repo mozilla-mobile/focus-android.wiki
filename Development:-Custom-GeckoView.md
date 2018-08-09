@@ -83,6 +83,6 @@ Now either build the `klarArmDebug` or `klarX86Debug` build variant from Android
 ./gradlew installKlarX86Debug
 ```
 
-Finally, the default renderer might be set as Webview. You can check for the presence or absence of the Gecko logo at "focus:about" to verify. You may change rendering engine settings at "focus:test" and then press back for the app to restart. This should store your engine preference until you uninstall or clear data.
+Finally, the default renderer might be set as Webview. You can check for the presence or absence of the Gecko logo at `focus:about` to verify. You may change rendering engine settings at `focus:test` and then press back for the app to restart. This should store your engine preference until you uninstall or clear data.
 
-You can also change the default engine at focus-android/app/src/debug/java/org/mozilla/focus/web/Config.kt. Setting DEFAULT_NEW_RENDERER to "true" will use GeckoView.
+You can also change the default engine at `focus-android/app/src/debug/java/org/mozilla/focus/web/Config.kt`. Setting `DEFAULT_NEW_RENDERER` to `true` will use GeckoView.
