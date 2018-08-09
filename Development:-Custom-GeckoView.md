@@ -65,20 +65,22 @@ Now locate the ```dependencies``` block. This block defines which dependencies a
 dependencies {
     // ...
 
-    // armCompile "org.mozilla:geckoview-nightly-armeabi-v7a:60.0a1"
-    armCompile (
+    // armImplementation "org.mozilla:geckoview-nightly-armeabi-v7a:60.0a1"
+    armImplementation (
             name: 'geckoview-official-withGeckoBinaries-noMinApi-release',
             ext: 'aar'
     )
-    x86Compile "org.mozilla:geckoview-nightly-x86:60.0a1"
+    x86Implementation "org.mozilla:geckoview-nightly-x86:60.0a1"
     
     // ...
 }
 ```
 
-Now either build the `klarGeckoArmDebug` or `klarGeckoX86Debug` build variant from Android Studio (Running "Sync Project with Gradle files" once might be needed) or build and install from the command line:
+Now either build the `klarArmDebug` or `klarX86Debug` build variant from Android Studio (Running "Sync Project with Gradle files" once might be needed) or build and install from the command line:
 
 ```bash
-./gradlew installKlarGeckoArmDebug
-./gradlew installKlarGeckoX86Debug
+./gradlew installGeckoArmDebug
+./gradlew installGeckoX86Debug
 ```
+
+Finally, the default renderer might be set as Webview. You can check for the presence or absence of the Gecko logo at "focus:about" to verify. You may change rendering engine settings at "focus:test" and then press back for the app to restart.
