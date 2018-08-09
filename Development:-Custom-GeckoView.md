@@ -59,7 +59,7 @@ repositories {
 }
 ```
 
-Now locate the ```dependencies``` block. This block defines which dependencies are needed to compile the application. Locate the already existing `armCompile` and `x86compile` statements. Those are currently pointing to AARs that are pulled from our build servers. Replace the correct one (x86 / ARM) to use the name of your local AAR:
+Now locate the ```dependencies``` block. This block defines which dependencies are needed to compile the application. Locate the already existing `armImplementation` and `x86Implementation` statements. Those are currently pointing to AARs that are pulled from our build servers. Replace the correct one (x86 / ARM) to use the name of your local AAR:
 
 ```groovy
 dependencies {
