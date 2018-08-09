@@ -79,8 +79,8 @@ dependencies {
 Now either build the `klarArmDebug` or `klarX86Debug` build variant from Android Studio (Running "Sync Project with Gradle files" once might be needed) or build and install from the command line:
 
 ```bash
-./gradlew installGeckoArmDebug
-./gradlew installGeckoX86Debug
+./gradlew installKlarArmDebug
+./gradlew installKlarX86Debug
 ```
 
 Finally, the default renderer might be set as Webview. You can check for the presence or absence of the Gecko logo at "focus:about" to verify. You may change rendering engine settings at "focus:test" and then press back for the app to restart.
