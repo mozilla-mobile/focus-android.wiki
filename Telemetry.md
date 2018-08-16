@@ -26,6 +26,7 @@ As part of the event ping the most recent state of the user's setting is sent (d
 | Stealth mode             | pref_secure                     | **true**/false
 | Autocomplete (Default)   | pref_autocomplete_preinstalled  | true/false
 | Autocomplete (Custom)    | pref_autocomplete_custom        | true/false
+|  Show tips on Firefox Focus home screen        | pref_key_homescreen_tips          | **true**/false
 
 (*) All values are sent as a `String`.
 
@@ -48,7 +49,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 
 | Event                                  | category | method                | object     | value  | extras.    |
 |----------------------------------------|----------|-----------------------|------------|--------|------------|
-| URL entered                            | action   | type_url              | search_bar |        | `options*` |
+| URL entered                            | action   | type_url              | search_bar |        | `search_suggestion: true/false` |
 | Search entered                         | action   | type_query            | search_bar |        |            |
 | Search hint clicked ("Search for ..")  | action   | select_query          | search_bar |        |            |
 | Link from third-party app              | action   | intent_url            | app        |        |            |
@@ -57,6 +58,8 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | "Pull to refresh"                      | action   | swipe                 | browser    | reload |            |
 | Autofill popup is shown                | action   | show                  | autofill   |        |            |
 | Autofill performed                     | action   | click                 | autofill   |        |            |
+| Enable Search Suggestion from prompt                            | action   | click              | search_suggestion_prompt |    true/false    |  |
+
 
 (*) `options` is a JSON map containing:
 
@@ -270,6 +273,23 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
   "total": "5"     // Total number of open tabs
 }
 ```
+
+### Homescreen Tips
+
+| Event                                    | category | method     | object | value  |
+|------------------------------------------|----------|------------|--------|--------|
+| Open in new tab tip displayed | action   | show | tip | open_in_new_tab_tip    |        |
+| Add to homescreen tip displayed  | action   | show | tip | add_to_homescreen_tip    |        |
+| Disable tracking protection tip displayed  | action   | show | tip | disable_tracking_protection_tip    |        |
+| Set default browser tip displayed  | action   | show | tip | default_browser_tip    |        |
+| Autocomplete URL tip displayed | action   | show | tip | add_autocomplete_url_tip    |        |
+| Open in new tab tip tapped | action   | click | tip | open_in_new_tab_tip    |        |
+| Add to homescreen tip tapped  | action   | click | tip | add_to_homescreen_tip    |        |
+| Disable tracking protection tip tapped  | action   | click | tip | disable_tracking_protection_tip    |        |
+| Set default browser tip tapped  | action   | click | tip | default_browser_tip    |        |
+| Autocomplete URL tip tapped | action   | click | tip | add_autocomplete_url_tip    |        |
+| Autocomplete URL tip tapped | action   | click | tip | add_autocomplete_url_tip    |        |
+| Homescreen tips enabled/disabled | action   | click | tip | add_autocomplete_url_tip    |        |
 
 ### SSL Errors
 
