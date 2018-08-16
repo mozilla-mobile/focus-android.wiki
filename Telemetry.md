@@ -26,7 +26,7 @@ As part of the event ping the most recent state of the user's setting is sent (d
 | Stealth mode             | pref_secure                     | **true**/false
 | Autocomplete (Default)   | pref_autocomplete_preinstalled  | true/false
 | Autocomplete (Custom)    | pref_autocomplete_custom        | true/false
-|  Show tips on Firefox Focus home screen        | pref_key_homescreen_tips          | **true**/false
+|  Show tips on Firefox Focus home screen        | pref_key_tips          | **true**/false
 
 (*) All values are sent as a `String`.
 
