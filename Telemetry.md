@@ -288,8 +288,7 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Disable tracking protection tip tapped  | action   | click | tip | disable_tracking_protection_tip    |        |
 | Set default browser tip tapped  | action   | click | tip | default_browser_tip    |        |
 | Autocomplete URL tip tapped | action   | click | tip | add_autocomplete_url_tip    |        |
-| Autocomplete URL tip tapped | action   | click | tip | add_autocomplete_url_tip    |        |
-| Homescreen tips enabled/disabled | action   | click | tip | add_autocomplete_url_tip    |        |
+| Homescreen tips enabled/disabled | action   | click | tip | add_to_homescreen_tip    |        |
 
 ### SSL Errors
 
