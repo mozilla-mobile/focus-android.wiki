@@ -10,7 +10,7 @@ forever to dig through the logs):
         ktlint \
         pmd \
         detektCheck \
-        testFocusWebviewX86Debug
+        app:assembleFocusArmDebug
 
 
 # Tasks omitted because they take a long time to run:
