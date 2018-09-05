@@ -3,6 +3,10 @@
 
 # Focus specific documentation
 
+### Resources
+* [Travis build log for Focus/Klar](https://travis-ci.org/mozilla-mobile/focus-android)
+* [Travis configuration in repo](https://github.com/mozilla-mobile/focus-android/blob/master/.travis.yml)
+
 ### ⚙️ In progress: Screenshots
 
 Taking screenshots is a long running progress. On taskcluster we can run this automatically and for multiple locales in parallel.
