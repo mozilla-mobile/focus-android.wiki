@@ -30,6 +30,7 @@ https://www.mozilla.org/firefox/focus/
 ## Developer Documentation
 
 * [Architecture decisions](https://github.com/mozilla-mobile/focus-android/wiki/Architecture-Decisions)
+* [Automation](https://github.com/mozilla-mobile/shared-docs/blob/master/android/automation.md)
 * [Content blocking](https://github.com/mozilla-mobile/focus-android/wiki/Content-blocking)
 * [Multisession architecture](https://github.com/mozilla-mobile/focus-android/wiki/Multisession-architecture)
 * [Localization](https://github.com/mozilla-mobile/focus-android/wiki/Localization)
