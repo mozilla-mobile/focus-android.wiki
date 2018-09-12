@@ -20,7 +20,7 @@ To create an emulator:
 
     8. **Device Testing**: If you wish to run tests on device, you need to enable Developer Options in the Settings menu (this is usually achieved by tapping **About Phone** -> **Build Number** 7 times), and enable '**USB Debugging**.'  Then connect the phone to PC via USB cable.
 
-     In order to avoid conflict with proprietary Android builds, our test setup uses Nexus/Pixel devices.  Our CI currently uses the following HW/SW configuration:
+     Our CI currently uses the following HW/SW configuration:
 
      _Firefox Focus_
      * Nexus 6, API 23 simulator
