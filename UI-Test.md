@@ -21,22 +21,27 @@ To create an emulator:
     8. **Device Testing**: If you wish to run tests on device, you need to enable Developer Options in the Settings menu (this is usually achieved by tapping **About Phone** -> **Build Number** 7 times), and enable '**USB Debugging**.'  Then connect the phone to PC via USB cable.
 
      In order to avoid conflict with proprietary Android builds, our test setup uses Nexus/Pixel devices.  Our CI currently uses the following HW/SW configuration:
-Firefox Focus
+
+     _Firefox Focus_
      * Nexus 6, API 23 simulator
      * Pixel 2, API 26 simulator
-Firefox Klar
+
+     _Firefox Klar_
      * Nexus 9, virtual, API Level 26
           
-4. Your android emulator is now ready to go! Now to run the automated tests!
+4. You are now ready to run the automated tests!
   1. Click the bottom left corner of Android Studio, and enable "**Build Variants**."  The Build Variants value should be set to one of the following:
-     * on device: '**focusArmDebug**' or '**klarArmDebug**'
-     * simulator: '**focusX86Debug**' or '**klarX86Debug**'
+
+     on device: '**focusArmDebug**' or '**klarArmDebug**'
+
+     simulator: '**focusX86Debug**' or '**klarX86Debug**'
+
   2. Click on the drop down on the top left of Android Studio below the path view, and select '**Tests**'
   3. navigate the sub-directories to the folder locations of the tests to be run. For example, UI Tests are located in **focus-android/app/src/androidTest/java/org.mozilla.focus.activity**
   4. To run all tests in folder right click on the folder and select run. For individual tests you will do the same but right click on the specific test.
-  5. select your emulator or your device connected via ADB
+  5. select your simulator or device (connected via ADB).
 
-From there Android Studio will compile and install Focus on the emulator or device and start running the tests. 
+From there Android Studio will compile and install Focus on the simulator or device and start running the tests. 
 
 If you just need to run Focus, select '**app**' from the **Configurations** pull-down menu and press Run button. 
 
