@@ -237,6 +237,9 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Select "Add another engine"    | action   | show     | custom_search_engine    |       |                      
 | Save custom search engine      | action   | save     | custom_search_engine    |       | `{"success": bool* }`
 | Click "Add search engine" ℹ️   | action   | click    | search_engine_learn_more|       | 
+| Open with default browser prompt| action  | show     | make_default_browser_open_with|       | 
+| Settings default browser prompt| action   | show    | make_default_browser_settings|       | 
+
 
 (*) `options` is a JSON map containing:
 
