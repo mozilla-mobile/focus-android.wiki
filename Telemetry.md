@@ -104,6 +104,8 @@ The event ping contains a list of events ([see event format on readthedocs.io](h
 | Save Image menu item selected          | action   | save   | browser_contextmenu | image      |
 | Image with Link context menu dismissed | action   | cancel | browser_contextmenu | image+link |
 | Open link in new tab                   | action   | open   | browser_contextmenu | tab        |
+| Open new tab in Focus from customtab context menu | action   | open | browser_contextmenu |  full_browser   |
+
 
 
 ### Erasing session
