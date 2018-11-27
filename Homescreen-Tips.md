@@ -21,12 +21,13 @@ Below is a list of tips available with their corresponding deep links:
 
 * "Open every link in Firefox Focus. Set Firefox Focus as default browser" -> Settings deep link
 * "Turn off tips on the Firefox Focus start screen" -> Settings deep link
+* "Turn off tips on the start screen" -> Settings deep link
+* "Trusted site? Allowlist disables Tracking Protection for sites you know and trust." -> Settings deep link
 * "Site behaving unexpectedly? Try turning off Tracking Protection" -> None
 * "Get one-tap access to sites you use most. Menu > Add to Home screen" -> [SUMO article](https://support.mozilla.org/en-US/kb/add-web-page-shortcuts-your-home-screen)
 * "Autocomplete URLs for sites you use most. Long-press any URL in the address bar" -> [SUMO article](https://support.mozilla.org/en-US/kb/autocomplete-settings-firefox-focus-address-bar)
 * "Open a link in a new tab. Long-press any link on a page" -> [SUMO article](https://support.mozilla.org/en-US/kb/open-new-tab-firefox-focus-android)
 * "Rather see the full desktop site? Menu > Request desktop site" -> [SUMO article](https://support.mozilla.org/en-US/kb/switch-desktop-view-firefox-focus-android)
-
 
 ## The Future of Tips
 If tips are received well, there are plans to update them in the future. A major change in consideration is hosting them server-side so they can be updated on the fly, rather than having to push an update to the app in order to change them. An android component for this feature is also being investigated.
