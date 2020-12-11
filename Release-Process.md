@@ -9,6 +9,14 @@
 6. The "FirefoxCI (release)" task will run and upload the APKs to Google Play.
 7. When the "(Focus for Android) Signing task" is complete, we take the signed APKs from there and upload them to the Github release (see prior releases for naming convention).
 
+## GeckoView upgrade
+
+Right now, to upgrade to the latest GeckoView version, we need to manually ensure the version matches with what we have in the Android Components version that we use.
+
+- Edit the `ext.gecko_release_version` and `ext.mozilla_components_version` versions that can be found in `/build.gradle`
+- You can find the GV version in the `release_version` attribute in [`Gecko.kt`](https://github.com/mozilla-mobile/android-components/blob/master/buildSrc/src/main/java/Gecko.kt).
+- Ensure that the version of AC used has the same GV version in it as well.
+
 ## Miscellaneous Notes
 
 At the moment (11/12/20), we cut releases from master and do not use release branches.
