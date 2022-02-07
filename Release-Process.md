@@ -1,6 +1,6 @@
 ### Creating a new Release Branch
 
-1. Create a branch name with the format `releases_v[version]` (for example: `releases_v87.0.0`).
+1. Create a branch name with the format `releases_v[version]` (for example: `releases_v87.0`).
 2. Pin the Android Components version to the final release version with the format `[version].0.0`.
 
    For example:
