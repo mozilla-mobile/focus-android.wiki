@@ -1,1 +1,1 @@
-This documentation has been moved into the main repository: https://github.com/mozilla-mobile/focus-android/blob/master/docs/Telemetry.md
+This documentation has been moved into the firefox-android repository: https://github.com/mozilla-mobile/firefox-android/blob/main/focus-android/docs/Telemetry.md
